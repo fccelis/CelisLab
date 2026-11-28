@@ -192,11 +192,13 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;paddi
 <script>
 (function(){
 const ids=['home','research','publications','team','news','contact'];
+const T={home:'',research:'Research · ',publications:'Publications · ',team:'Team · ',news:'News · ',contact:'Contact · '};
 function show(){
  const h=(location.hash||'').slice(1),id=ids.includes(h)?h:'home';
  ids.forEach(v=>document.getElementById(v).classList.toggle('on',v===id));
  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id));
  window.scrollTo(0,0);
+ document.title=T[id]+'Biomolecular Analysis and Characterization';
 }
 addEventListener('hashchange',show);show();
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
