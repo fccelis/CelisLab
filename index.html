@@ -84,8 +84,10 @@ h2.sh{font-size:1.7rem;margin-bottom:1.2rem}
 .fig .l{fill:none;stroke:currentColor;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
 .np{fill:#f5b301;stroke:#b87a00;stroke-width:2}
 .prj{padding:1rem 0;border-top:1px solid var(--line)}.prj b{display:block}.prj span{display:block;color:var(--muted);font-size:.95rem}
-.ag{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.5rem}
+.ag{display:flex;gap:1.75rem 2.25rem;flex-wrap:wrap;justify-content:flex-start;align-items:center;margin-top:1.5rem}
 .ag .lg{min-width:150px;height:64px;font-size:.9rem}
+.ag .lg:has(img){min-width:0;height:auto;padding:0;border:none;justify-content:flex-start}
+.ag .lg img{height:83px;width:auto;max-width:280px;max-height:none;object-fit:contain}
 .year{font-family:var(--sans);font-weight:600;font-size:1.7rem;letter-spacing:.03em;color:var(--accent);margin:2.8rem 0 .4rem}
 .pub{padding:1rem 0;border-bottom:1px solid var(--line)}
 .pub .t{font-weight:600;text-decoration:none;color:var(--text);font-size:1.08rem}.pub .t:hover{color:var(--accent);text-decoration:underline}
@@ -94,11 +96,17 @@ h2.sh{font-size:1.7rem;margin-bottom:1.2rem}
 .pub.has{display:grid;grid-template-columns:1fr 144px;gap:1.5rem;align-items:start}
 .pi img{display:block;width:100%;max-height:144px;object-fit:contain;border-radius:8px}
 @media (max-width:760px){.pub.has{grid-template-columns:1fr}.pi{width:144px}}
+.prj.has{display:grid;grid-template-columns:1fr 144px;gap:1.5rem;align-items:start}
+@media (max-width:760px){.prj.has{grid-template-columns:1fr}}
 .grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
-.grid.team{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
-@media (max-width:700px){.grid.team{grid-template-columns:1fr}}
+.grid.team{display:grid;grid-template-columns:1fr;gap:1.25rem}
+.grid.team .card{display:grid;grid-template-columns:auto 1fr;gap:2rem;align-items:center;text-align:left;padding:1.1rem 1.6rem}
+.grid.team .av{margin:0}
+.grid.team .soc{justify-content:flex-start;margin:.7rem 0 1.3rem}
+.grid.team .bio{text-align:justify;hyphens:none}
+@media (max-width:700px){.grid.team .card{grid-template-columns:1fr;gap:1.2rem}}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.6rem;text-align:center}
-.av{width:234px;height:234px;border-radius:50%;margin:0 auto 1rem;display:grid;place-items:center;font-family:var(--serif);font-size:4rem;background:var(--line);color:var(--muted);overflow:hidden}
+.av{width:257px;height:257px;border-radius:50%;margin:0 auto 1rem;display:grid;place-items:center;font-family:var(--serif);font-size:4.4rem;background:var(--line);color:var(--muted);overflow:hidden}
 .av img{width:100%;height:100%;object-fit:cover}
 @media (max-width:380px){.av{width:180px;height:180px;font-size:3.1rem}}
 .card h3{font-size:1.15rem}.card p{margin:.2rem 0 0;font-size:.92rem;color:var(--muted)}
@@ -154,6 +162,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;paddi
 <h2 class="sh" style="margin-top:3rem">Funding</h2>
 <div id="projects"></div>
 <div class="ag" id="agencies"></div>
+<div id="transfer-wrap" hidden><h2 class="sh" style="margin-top:3rem">Technological Transfer</h2><div id="transfer"></div></div>
 </div></section>
 
 <section class="view" id="publications"><div class="wrap page">
@@ -239,7 +248,7 @@ get('team').then(d=>{
   if(p.linkedin)s.push(`<a href="${esc(lnk(p.linkedin))}" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic"><use href="#i-in"/></svg></a>`);
   if(p.orcid){const o=/^\d{4}-/.test(p.orcid.trim())?'https://orcid.org/'+p.orcid.trim():lnk(p.orcid);s.push(`<a href="${esc(o)}" target="_blank" rel="noopener" aria-label="ORCID"><svg class="ic"><use href="#i-id"/></svg></a>`)}
   if(p.teaching)s.push(`<a class="txt" href="${esc(lnk(p.teaching))}" target="_blank" rel="noopener">Faculty Profile</a>`);
-  return `<div class="card"><div class="av">${p.photo?`<img src="${esc(img(p.photo))}" alt="${esc(p.name)}">`:esc(ini)}</div><h3>${esc(p.name)}</h3><p class="role">${esc(p.role)}</p>${s.length?`<div class="soc">${s.join('')}</div>`:''}${p.bio?`<p class="bio">${esc(p.bio)}</p>`:''}</div>`;
+  return `<div class="card"><div class="av">${p.photo?`<img src="${esc(img(p.photo))}" alt="${esc(p.name)}">`:esc(ini)}</div><div class="pinfo"><h3>${esc(p.name)}</h3><p class="role">${esc(p.role)}</p>${s.length?`<div class="soc">${s.join('')}</div>`:''}${p.bio?`<p class="bio">${esc(p.bio)}</p>`:''}</div></div>`;
  };
  set('team-list',cur.map(person).join(''));
  set('past-list',past.map(p=>`<div>${esc(p.name)}<span>${[p.role,p.years,p.now?'Now: '+p.now:''].filter(Boolean).map(esc).join(' · ')}</span></div>`).join(''));
@@ -263,6 +272,16 @@ get('research').then(d=>{
  if(d.intro)set('r-intro',esc(d.intro));
  const C={Coral:'var(--c1)',Violet:'var(--c2)',Teal:'var(--c4)',Amber:'var(--c3)',Pink:'var(--c5)',Blue:'var(--c6)'},A=['Coral','Violet','Teal','Amber','Pink','Blue'];
  set('research-lines',(d.lines||[]).map((l,i)=>`<div class="row${i%2?' alt':''}${l.image?'':' noimg'}" style="--k:${C[l.color]||C[A[i%A.length]]}">${l.image?`<div class="fg"><img class="fig" src="${esc(img(l.image))}" alt="${esc(l.title)}"></div>`:''}<div><h3>${esc(l.title)}</h3><p>${esc(l.description)}</p>${l.why?`<p class="why"><b>Why it matters</b>${esc(l.why)}</p>`:''}</div></div>`).join(''));
+});
+
+get('transfer').then(d=>{
+ const a=d.items||[];if(!a.length)return;
+ const row=(k,v)=>v?`<span>${k}: ${esc(v)}</span>`:'';
+ set('transfer',a.map(p=>{
+  const b=`<div><b>${esc(p.title)}</b>${row('Reference',p.reference)}${row('Application number',p.application)}${row('Funding',p.funding)}${row('Year',p.year)}${row('Duration',p.duration)}</div>`;
+  return p.image?`<div class="prj has">${b}<div class="pi"><img src="${esc(img(p.image))}" alt="" loading="lazy"></div></div>`:`<div class="prj">${b}</div>`;
+ }).join(''));
+ document.getElementById('transfer-wrap').hidden=false;
 });
 
 get('funding').then(d=>{
