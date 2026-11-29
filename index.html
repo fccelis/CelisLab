@@ -56,6 +56,7 @@ h2.sh{font-size:1.7rem;margin-bottom:1.2rem}
 .nw time{font-size:.85rem;color:var(--accent);font-weight:600;letter-spacing:.06em}
 .filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}.chip{font:inherit;font-size:.9rem;font-weight:500;padding:.4rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer}.chip.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
 .lead,.row p,.nw p,.cols p,.cols li{text-align:justify;hyphens:none}
+.card .bio,.nw p,.row p,#r-intro{white-space:pre-line}
 .hero p{text-align:center;hyphens:none}
 .lg:has(img){border-color:transparent}.lg img{max-height:64px;max-width:200px;width:auto}
 .logos .lg{min-width:280px;height:108px;max-width:100%}
@@ -94,12 +95,12 @@ h2.sh{font-size:1.7rem;margin-bottom:1.2rem}
 .pi img{display:block;width:100%;max-height:144px;object-fit:contain;border-radius:8px}
 @media (max-width:760px){.pub.has{grid-template-columns:1fr}.pi{width:144px}}
 .grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
-.grid.team{display:flex;flex-wrap:wrap;justify-content:center;gap:1.25rem;max-width:780px;margin:0 auto}
-.grid.team .card{width:calc(50% - .625rem)}
-@media (max-width:600px){.grid.team .card{width:100%}}
+.grid.team{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
+@media (max-width:700px){.grid.team{grid-template-columns:1fr}}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.6rem;text-align:center}
-.av{width:180px;height:180px;border-radius:50%;margin:0 auto 1rem;display:grid;place-items:center;font-family:var(--serif);font-size:3.1rem;background:var(--line);color:var(--muted);overflow:hidden}
+.av{width:234px;height:234px;border-radius:50%;margin:0 auto 1rem;display:grid;place-items:center;font-family:var(--serif);font-size:4rem;background:var(--line);color:var(--muted);overflow:hidden}
 .av img{width:100%;height:100%;object-fit:cover}
+@media (max-width:380px){.av{width:180px;height:180px;font-size:3.1rem}}
 .card h3{font-size:1.15rem}.card p{margin:.2rem 0 0;font-size:.92rem;color:var(--muted)}
 .card .role{color:var(--accent);font-weight:500}
 .soc{display:flex;gap:.6rem;justify-content:center;align-items:center;flex-wrap:wrap;margin:.7rem 0}
@@ -237,8 +238,8 @@ get('team').then(d=>{
   if(p.email)s.push(`<a href="mailto:${esc(p.email)}" aria-label="Email"><svg class="ic"><use href="#i-mail"/></svg></a>`);
   if(p.linkedin)s.push(`<a href="${esc(lnk(p.linkedin))}" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic"><use href="#i-in"/></svg></a>`);
   if(p.orcid){const o=/^\d{4}-/.test(p.orcid.trim())?'https://orcid.org/'+p.orcid.trim():lnk(p.orcid);s.push(`<a href="${esc(o)}" target="_blank" rel="noopener" aria-label="ORCID"><svg class="ic"><use href="#i-id"/></svg></a>`)}
-  if(p.teaching)s.push(`<a class="txt" href="${esc(lnk(p.teaching))}" target="_blank" rel="noopener">Teaching</a>`);
-  return `<div class="card"><div class="av">${p.photo?`<img src="${esc(img(p.photo))}" alt="${esc(p.name)}">`:esc(ini)}</div><h3>${esc(p.name)}</h3><p class="role">${esc(p.role)}</p>${s.length?`<div class="soc">${s.join('')}</div>`:''}${p.bio?`<p>${esc(p.bio)}</p>`:''}</div>`;
+  if(p.teaching)s.push(`<a class="txt" href="${esc(lnk(p.teaching))}" target="_blank" rel="noopener">Faculty Profile</a>`);
+  return `<div class="card"><div class="av">${p.photo?`<img src="${esc(img(p.photo))}" alt="${esc(p.name)}">`:esc(ini)}</div><h3>${esc(p.name)}</h3><p class="role">${esc(p.role)}</p>${s.length?`<div class="soc">${s.join('')}</div>`:''}${p.bio?`<p class="bio">${esc(p.bio)}</p>`:''}</div>`;
  };
  set('team-list',cur.map(person).join(''));
  set('past-list',past.map(p=>`<div>${esc(p.name)}<span>${[p.role,p.years,p.now?'Now: '+p.now:''].filter(Boolean).map(esc).join(' · ')}</span></div>`).join(''));
