@@ -1,4 +1,37 @@
 {
+  "projects": [
+    {
+      "title": "Advances in quantitative proteomics analysis using functional nanomaterials",
+      "agency": "Ministerio de Ciencia, Innovación y Universidades",
+      "call": "Proyectos de Generación del Conocimiento",
+      "reference": "PID2025-169504NA-I00",
+      "duration": "2027 – 2029",
+      "pi": "Francisco Calderón Celis"
+    },
+    {
+      "title": "SCOPE",
+      "agency": "Marco de Autoevaluación de Excelencia-MaX",
+      "reference": "DEEP-Max-2024_IBBTEC",
+      "duration": "2026 – 2027",
+      "pi": "Francisco Calderón Celis"
+    },
+    {
+      "title": "Towards a comprehensive quantitative characterization of biomolecules in Life Sciences and the Environment",
+      "agency": "Ministerio de Ciencia, Innovación y Universidades",
+      "call": "Ayudas Ramón y Cajal 2024",
+      "reference": "RYC2024-048391-I",
+      "duration": "2026 - 2030",
+      "pi": "Francisco Calderón Celis"
+    },
+    {
+      "title": "Advances in the generic and absolute quantification of proteins and their PTMs in complex samples using ICP-MS",
+      "agency": "Fundación para el Fomento en Asturias de la Investigación Científica Aplicada y la Tecnología (FICYT)",
+      "call": "Margarita Salas Junior Fellowship",
+      "reference": "AYUD/2021/58459",
+      "duration": "2022 - 2023",
+      "pi": "Francisco Calderón Celis"
+    }
+  ],
   "agencies": [
     {
       "name": "MCIU",
