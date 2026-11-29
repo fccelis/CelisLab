@@ -96,8 +96,9 @@ h2.sh{font-size:1.7rem;margin-bottom:1.2rem}
 .pub.has{display:grid;grid-template-columns:1fr 144px;gap:1.5rem;align-items:start}
 .pi img{display:block;width:100%;max-height:144px;object-fit:contain;border-radius:8px}
 @media (max-width:760px){.pub.has{grid-template-columns:1fr}.pi{width:144px}}
-.prj.has{display:grid;grid-template-columns:1fr 144px;gap:1.5rem;align-items:start}
-@media (max-width:760px){.prj.has{grid-template-columns:1fr}}
+.prj.has{display:grid;grid-template-columns:1fr 115px;gap:1.5rem;align-items:start}
+.prj.has .pi img{max-height:115px}
+@media (max-width:760px){.prj.has{grid-template-columns:1fr}.prj.has .pi{width:115px}}
 .grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
 .grid.team{display:grid;grid-template-columns:1fr;gap:1.25rem}
 .grid.team .card{display:grid;grid-template-columns:auto 1fr;gap:2rem;align-items:center;text-align:left;padding:1.1rem 1.6rem}
@@ -162,7 +163,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;paddi
 <h2 class="sh" style="margin-top:3rem">Funding</h2>
 <div id="projects"></div>
 <div class="ag" id="agencies"></div>
-<div id="transfer-wrap" hidden><h2 class="sh" style="margin-top:3rem">Technological Transfer</h2><div id="transfer"></div></div>
+<div id="transfer-wrap" hidden><h2 class="sh" style="margin-top:5rem">Technological Transfer</h2><div id="transfer"></div></div>
 </div></section>
 
 <section class="view" id="publications"><div class="wrap page">
@@ -187,7 +188,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;paddi
 <h1>Contact</h1>
 <p class="lead hl" style="margin:1.75rem 0 .9rem;font-size:1rem">We are always happy to hear from prospective students, postdocs and collaborators.</p>
 <p class="lead hl" style="margin-bottom:.9rem;font-size:1rem">We are also open to hosting Erasmus+, Bachelor’s and Master’s thesis students (TFG/TFM).</p>
-<p class="lead hl" style="font-size:1rem">Tell us about your interests and we will find a project that fits.</p>
+<p class="lead hl" style="font-size:1rem;margin-bottom:4.5rem">Tell us about your interests and we will find a project that fits.</p>
 <div class="cols">
 <div><h2>Join the group</h2><p style="color:var(--muted)">If you are interested in our research, send us a short message including:</p>
 <ul><li>A brief introduction and your background</li><li>Your CV</li><li>The topics you would like to work on</li></ul></div>
