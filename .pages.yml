@@ -109,3 +109,21 @@ content:
           - { name: name, label: Name, type: string }
           - { name: logo, label: Logo, type: image }
           - { name: url, label: Website, type: string }
+  - name: transfer
+    label: Technological Transfer
+    type: file
+    path: data/transfer.json
+    format: json
+    fields:
+      - name: items
+        label: Patents and research contracts
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Project title, type: string }
+          - { name: reference, label: Reference, type: string }
+          - { name: application, label: Application number, type: string }
+          - { name: funding, label: Funding, type: string }
+          - { name: year, label: Year, type: string }
+          - { name: duration, label: Duration, type: string }
+          - { name: image, label: Image (optional – e.g. company logo), type: image }
