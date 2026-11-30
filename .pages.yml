@@ -127,3 +127,30 @@ content:
           - { name: year, label: Year, type: string }
           - { name: duration, label: Duration, type: string }
           - { name: image, label: Image (optional – e.g. company logo), type: image }
+  - name: technology
+    label: Technology
+    type: file
+    path: data/technology.json
+    format: json
+    fields:
+      - { name: publish, label: Publish this section, type: boolean }
+      - { name: intro, label: Introduction, type: text }
+      - name: instruments
+        label: Instruments & technologies
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: model, label: Manufacturer / model (optional), type: string }
+          - { name: description, label: Description, type: text }
+          - { name: category, label: Category (optional), type: string }
+          - { name: image, label: Photo (optional), type: image }
+      - name: services
+        label: Services
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: description, label: Description, type: text }
+          - { name: category, label: Category (optional), type: string }
+          - { name: link, label: Link (optional), type: string }
