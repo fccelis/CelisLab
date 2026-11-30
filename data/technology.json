@@ -9,9 +9,13 @@
       "image": "images/vanquish-duo-2000x2000.jpg-650.webp"
     },
     {
-      "name": "Technique or platform",
-      "description": "Short description of the technique and what it is used for.",
-      "category": "Nanomaterials"
+      "name": "Electrophoresis",
+      "description": "Poliacrilamide gel electrophoresis for the analysis of proteins",
+      "image": "images/PCR-and-Real-Time-PCR-Educational-Kits.png"
+    },
+    {
+      "name": "Nanomaterials synthesis",
+      "description": "Hydrothermal nanomaterial synthesis"
     }
   ],
   "services": [
