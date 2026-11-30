@@ -3,14 +3,14 @@
   "intro": "Beyond the core facilities and services offered by the institute, our group also provides access to specialized equipment and services, which are detailed below.",
   "instruments": [
     {
-      "name": "HPLC Vanquish Neo with UV-Vis detector",
-      "description": "- HPLC analysis of biomolecules with UV-Vis detector\n- Online phosphopeptide enrichment",
-      "category": "Liquid Chromatography",
+      "name": "Liquid Chromatography",
+      "model": "Thermo Vanquish Neo with UV-Vis detector",
+      "description": "- HPLC analysis of biomolecules with UV-Vis detection\n- Online phosphopeptide enrichment",
       "image": "images/vanquish-duo-2000x2000.jpg-650.webp"
     },
     {
       "name": "Electrophoresis",
-      "description": "Poliacrilamide gel electrophoresis for the analysis of proteins",
+      "description": "- Polyacrylamide gel electrophoresis for the analysis of proteins",
       "image": "images/PCR-and-Real-Time-PCR-Educational-Kits.png"
     },
     {
