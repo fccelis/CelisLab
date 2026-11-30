@@ -1,28 +1,24 @@
 {
-  "publish": false,
+  "publish": true,
   "intro": "Short introduction to the technologies available in the group and the services we can offer to other research groups and companies.",
   "instruments": [
     {
-      "name": "Instrument name",
-      "model": "Manufacturer · Model",
-      "description": "Short description of what this instrument allows us to do.",
-      "category": "Mass spectrometry",
-      "image": ""
+      "name": "HPLC Vanquish Neo with UV-Vis detector",
+      "description": "- HPLC analysis of biomolecules with UV-Vis detector\n- Online phosphopeptide enrichment",
+      "category": "Liquid Chromatography",
+      "image": "images/vanquish-duo-2000x2000.jpg-650.webp"
     },
     {
       "name": "Technique or platform",
-      "model": "",
       "description": "Short description of the technique and what it is used for.",
-      "category": "Nanomaterials",
-      "image": ""
+      "category": "Nanomaterials"
     }
   ],
   "services": [
     {
       "title": "Service title",
       "description": "Two or three lines describing what we offer and who it is for. Contact us for details.",
-      "category": "Proteomics",
-      "link": ""
+      "category": "Proteomics"
     }
   ]
 }
