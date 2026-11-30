@@ -96,6 +96,14 @@ h2.sh{font-size:1.7rem;margin-bottom:1.2rem}
 .pub.has{display:grid;grid-template-columns:1fr 144px;gap:1.5rem;align-items:start}
 .pi img{display:block;width:100%;max-height:144px;object-fit:contain;border-radius:8px}
 @media (max-width:760px){.pub.has{grid-template-columns:1fr}.pi{width:144px}}
+.tk{padding:1.4rem 0;border-top:1px solid var(--line)}
+.tk.has{display:grid;grid-template-columns:1fr 144px;gap:1.5rem;align-items:start}
+.tk h3{font-size:1.3rem;margin:0 0 .3rem}
+.tk .tg{margin:0 0 .5rem}
+.tk .tm{display:block;color:var(--accent);font-size:.9rem;font-weight:500;margin-bottom:.4rem}
+.tk p{margin:0;color:var(--muted);text-align:justify;hyphens:none;white-space:pre-line}
+.tcta{margin-top:3.5rem}
+@media (max-width:760px){.tk.has{grid-template-columns:1fr}.tk .pi{width:144px}}
 .prj.has{display:grid;grid-template-columns:1fr 115px;gap:1.5rem;align-items:start}
 .prj.has .pi img{max-height:115px}
 @media (max-width:760px){.prj.has{grid-template-columns:1fr}.prj.has .pi{width:115px}}
@@ -136,7 +144,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;paddi
 </svg>
 <header><div class="bar">
 <a class="brand" href="#home" aria-label="Home"><img src="images/logo.webp" alt="Group logo"></a>
-<nav id="nav"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#team">Team</a><a href="#news">News</a><a href="#contact">Contact</a></nav>
+<nav id="nav"><a href="#research">Research</a><a href="#technology" id="nav-tech" hidden>Technology</a><a href="#publications">Publications</a><a href="#team">Team</a><a href="#news">News</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <main>
@@ -164,6 +172,14 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;paddi
 <div id="projects"></div>
 <div class="ag" id="agencies"></div>
 <div id="transfer-wrap" hidden><h2 class="sh" style="margin-top:5rem">Technological Transfer</h2><div id="transfer"></div></div>
+</div></section>
+
+<section class="view" id="technology"><div class="wrap page">
+<h1>Technology</h1>
+<p class="lead" id="t-intro" hidden></p>
+<div id="t-instr-wrap" hidden><h2 class="sh">Instruments &amp; technologies</h2><div id="t-instr"></div></div>
+<div id="t-serv-wrap" hidden><h2 class="sh" style="margin-top:4rem">Services</h2><div id="t-serv"></div></div>
+<div class="tcta"><a class="btn g" href="#contact">Interested in our services? Get in touch</a></div>
 </div></section>
 
 <section class="view" id="publications"><div class="wrap page">
@@ -205,10 +221,11 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;paddi
 
 <script>
 (function(){
-const ids=['home','research','publications','team','news','contact'];
-const T={home:'',research:'Research · ',publications:'Publications · ',team:'Team · ',news:'News · ',contact:'Contact · '};
+const ids=['home','research','technology','publications','team','news','contact'];
+let techOn=false;
+const T={home:'',research:'Research · ',technology:'Technology · ',publications:'Publications · ',team:'Team · ',news:'News · ',contact:'Contact · '};
 function show(){
- const h=(location.hash||'').slice(1),id=ids.includes(h)?h:'home';
+ const h=(location.hash||'').slice(1);let id=ids.includes(h)?h:'home';if(id==='technology'&&!techOn)id='home';
  ids.forEach(v=>document.getElementById(v).classList.toggle('on',v===id));
  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id));
  window.scrollTo(0,0);
@@ -273,6 +290,25 @@ get('research').then(d=>{
  if(d.intro)set('r-intro',esc(d.intro));
  const C={Coral:'var(--c1)',Violet:'var(--c2)',Teal:'var(--c4)',Amber:'var(--c3)',Pink:'var(--c5)',Blue:'var(--c6)'},A=['Coral','Violet','Teal','Amber','Pink','Blue'];
  set('research-lines',(d.lines||[]).map((l,i)=>`<div class="row${i%2?' alt':''}${l.image?'':' noimg'}" style="--k:${C[l.color]||C[A[i%A.length]]}">${l.image?`<div class="fg"><img class="fig" src="${esc(img(l.image))}" alt="${esc(l.title)}"></div>`:''}<div><h3>${esc(l.title)}</h3><p>${esc(l.description)}</p>${l.why?`<p class="why"><b>Why it matters</b>${esc(l.why)}</p>`:''}</div></div>`).join(''));
+});
+
+get('technology').then(d=>{
+ if(d.publish!==true)return;
+ techOn=true;document.getElementById('nav-tech').hidden=false;
+ const tag=c=>c?`<span class="tg">${esc(c)}</span>`:'';
+ const ins=d.instruments||[],sv=d.services||[];
+ if(d.intro){set('t-intro',esc(d.intro));document.getElementById('t-intro').hidden=false}
+ set('t-instr',ins.map(i=>{
+  const b=`<div>${tag(i.category)}<h3>${esc(i.name)}</h3>${i.model?`<span class="tm">${esc(i.model)}</span>`:''}${i.description?`<p>${esc(i.description)}</p>`:''}</div>`;
+  return i.image?`<div class="tk has">${b}<div class="pi"><img src="${esc(img(i.image))}" alt="${esc(i.name)}" loading="lazy"></div></div>`:`<div class="tk">${b}</div>`;
+ }).join(''));
+ set('t-serv',sv.map(x=>{
+  const t=x.link?`<a href="${esc(lnk(x.link))}" target="_blank" rel="noopener">${esc(x.title)}</a>`:esc(x.title);
+  return `<div class="tk"><div>${tag(x.category)}<h3>${t}</h3>${x.description?`<p>${esc(x.description)}</p>`:''}</div></div>`;
+ }).join(''));
+ document.getElementById('t-instr-wrap').hidden=!ins.length;
+ document.getElementById('t-serv-wrap').hidden=!sv.length;
+ if(location.hash==='#technology')show();
 });
 
 get('transfer').then(d=>{
