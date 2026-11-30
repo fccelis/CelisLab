@@ -9,13 +9,14 @@
       "image": "images/vanquish-duo-2000x2000.jpg-650.webp"
     },
     {
-      "name": "Electrophoresis",
+      "name": "Protein gel electrophoresis",
+      "model": "Bio-Rad Mino Protean 4-cell",
       "description": "- Polyacrylamide gel electrophoresis for the analysis of proteins",
       "image": "images/PCR-and-Real-Time-PCR-Educational-Kits.png"
     },
     {
       "name": "Nanomaterials synthesis",
-      "description": "- Hydrothermal nanomaterial synthesis"
+      "description": "- Synthesis of nanomaterials with hydrothermal teflon reactor"
     }
   ]
 }
