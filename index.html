@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f4f6f5;--deep:#173d46;--surface:#fff;--text:#1d2433;--muted:#5d6678;--line:#dde5e0;--accent:#0b7f8a;--accent-soft:#e0f1f2;--c1:#ff6b5b;--c2:#7c5cff;--c3:#f5a623;--c4:#12b5a6;--c5:#e8559a;--c6:#3b82f6;
+:root{--bg:#f4f6f5;--deep:#173d46;--surface:#fff;--text:#1d2433;--muted:#454d5e;--line:#dde5e0;--accent:#0a6f79;--accent-soft:#e0f1f2;--c1:#ff6b5b;--c2:#7c5cff;--c3:#f5a623;--c4:#12b5a6;--c5:#e8559a;--c6:#3b82f6;
 --serif:'Fraunces',Georgia,'Times New Roman',serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1417;--surface:#161d21;--text:#e8ece9;--muted:#9aa5a8;--line:#27323a;--accent:#6fc2b9;--accent-soft:#17302f;--deep:#9fd8d1;color-scheme:dark}}
@@ -178,7 +178,6 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;paddi
 <h1>Technology</h1>
 <p class="lead" id="t-intro" hidden></p>
 <div id="t-instr-wrap" hidden><h2 class="sh">Instruments &amp; technologies</h2><div id="t-instr"></div></div>
-<div id="t-serv-wrap" hidden><h2 class="sh" style="margin-top:4rem">Services</h2><div id="t-serv"></div></div>
 <div class="tcta"><a class="btn g" href="#contact">Interested in our services? Get in touch</a></div>
 </div></section>
 
@@ -221,7 +220,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;paddi
 
 <script>
 (function(){
-const ids=['home','research','technology','publications','team','news','contact'];
+const ids=['home','research','publications','team','news','technology','contact'];
 let techOn=false;
 const T={home:'',research:'Research · ',technology:'Technology · ',publications:'Publications · ',team:'Team · ',news:'News · ',contact:'Contact · '};
 function show(){
@@ -296,18 +295,13 @@ get('technology').then(d=>{
  if(d.publish!==true)return;
  techOn=true;document.getElementById('nav-tech').hidden=false;
  const tag=c=>c?`<span class="tg">${esc(c)}</span>`:'';
- const ins=d.instruments||[],sv=d.services||[];
+ const ins=d.instruments||[];
  if(d.intro){set('t-intro',esc(d.intro));document.getElementById('t-intro').hidden=false}
  set('t-instr',ins.map(i=>{
   const b=`<div>${tag(i.category)}<h3>${esc(i.name)}</h3>${i.model?`<span class="tm">${esc(i.model)}</span>`:''}${i.description?`<p>${esc(i.description)}</p>`:''}</div>`;
   return i.image?`<div class="tk has">${b}<div class="pi"><img src="${esc(img(i.image))}" alt="${esc(i.name)}" loading="lazy"></div></div>`:`<div class="tk">${b}</div>`;
  }).join(''));
- set('t-serv',sv.map(x=>{
-  const t=x.link?`<a href="${esc(lnk(x.link))}" target="_blank" rel="noopener">${esc(x.title)}</a>`:esc(x.title);
-  return `<div class="tk"><div>${tag(x.category)}<h3>${t}</h3>${x.description?`<p>${esc(x.description)}</p>`:''}</div></div>`;
- }).join(''));
  document.getElementById('t-instr-wrap').hidden=!ins.length;
- document.getElementById('t-serv-wrap').hidden=!sv.length;
  if(location.hash==='#technology')show();
 });
 
