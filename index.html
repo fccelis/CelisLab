@@ -6,6 +6,16 @@
 <title>Biomolecular Analysis and Characterization</title>
 <meta name="description" content="Research group working at the interface of analytical chemistry and molecular biochemistry: quantitative proteomics, functional nanomaterials and environmental biomolecule characterization.">
 <meta property="og:title" content="Biomolecular Analysis and Characterization">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fccelis990.github.io/">
+<meta property="og:description" content="Research group working at the interface of analytical chemistry and molecular biochemistry: quantitative proteomics, functional nanomaterials and environmental biomolecule characterization.">
+<meta property="og:image" content="https://fccelis990.github.io/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Group logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f6f5">
+<meta name="color-scheme" content="light only">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="apple-touch-icon" href="images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,9 +24,7 @@
 <style>
 :root{--bg:#f4f6f5;--deep:#173d46;--surface:#fff;--text:#1d2433;--muted:#454d5e;--line:#dde5e0;--accent:#0a6f79;--accent-soft:#e0f1f2;--c1:#ff6b5b;--c2:#7c5cff;--c3:#f5a623;--c4:#12b5a6;--c5:#e8559a;--c6:#3b82f6;
 --serif:'Fraunces',Georgia,'Times New Roman',serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1417;--surface:#161d21;--text:#e8ece9;--muted:#9aa5a8;--line:#27323a;--accent:#6fc2b9;--accent-soft:#17302f;--deep:#9fd8d1;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0f1417;--surface:#161d21;--text:#e8ece9;--muted:#9aa5a8;--line:#27323a;--accent:#6fc2b9;--accent-soft:#17302f;--deep:#9fd8d1;color-scheme:dark}
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light only}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
@@ -27,11 +35,20 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:.5rem 1rem;padding:.45rem 1.5rem;max-width:1040px;margin:0 auto;flex-wrap:wrap}
 .brand{display:block;line-height:0}.brand img{height:55px;width:auto;display:block}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand img{background:#fff;padding:4px 10px;border-radius:8px}}
-:root[data-theme="dark"] .brand img{background:#fff;padding:4px 10px;border-radius:8px}
 nav{display:flex;gap:.25rem;overflow-x:auto}
 nav a{color:var(--muted);text-decoration:none;font-size:.95rem;font-weight:500;padding:.4rem .75rem;border-radius:999px;white-space:nowrap}
 nav a.on{background:var(--accent-soft);color:var(--accent)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;padding:0;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger span{display:block;width:20px;height:2px;background:var(--text);border-radius:2px;transition:transform .2s,opacity .2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media (max-width:760px){
+ .burger{display:flex}
+ nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:.15rem;background:var(--bg);border-bottom:1px solid var(--line);padding:.5rem 1.5rem 1rem;overflow:visible;box-shadow:0 12px 24px rgba(0,0,0,.06)}
+ nav.open{display:flex}
+ nav a{padding:.75rem 1rem;font-size:1.05rem}
+}
 .view{display:none;animation:in .35s ease}.view.on{display:block}
 @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .hero{position:relative;overflow:hidden;min-height:max(560px,calc(100svh - 90px));display:flex;align-items:center;padding:4rem 0;
@@ -66,7 +83,7 @@ h2.sh{font-size:1.7rem;margin-bottom:1.2rem}
 .ph iframe{display:block;width:100%;height:100%;border:0}
 .tg{display:inline-block;margin-left:.6rem;padding:.05rem .65rem;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:.75rem;font-weight:600}
 .nw h3{font-size:1.3rem;margin:.2rem 0 .4rem}.nw p{margin:0;color:var(--muted)}
-.page{padding:4rem 0 5rem}
+.page{padding:4rem 1.5rem 5rem}
 .page h1{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:.8rem}
 .lead{color:var(--muted);margin:0 0 2.5rem}
 .lead.hl{color:var(--deep);font-weight:600;font-size:1.1rem}
@@ -145,6 +162,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;paddi
 <header><div class="bar">
 <a class="brand" href="#home" aria-label="Home"><img src="images/logo.webp" alt="Group logo"></a>
 <nav id="nav"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#team">Team</a><a href="#news">News</a><a href="#technology" id="nav-tech" hidden>Technology</a><a href="#contact">Contact</a></nav>
+<button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
 </div></header>
 
 <main>
@@ -223,12 +241,17 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;paddi
 const ids=['home','research','publications','team','news','technology','contact'];
 let techOn=false;
 const T={home:'',research:'Research · ',technology:'Technology · ',publications:'Publications · ',team:'Team · ',news:'News · ',contact:'Contact · '};
+const bg=document.getElementById('burger'),nv=document.getElementById('nav');
+function closeMenu(){nv.classList.remove('open');bg.setAttribute('aria-expanded','false')}
+bg.addEventListener('click',()=>{const o=nv.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
 function show(){
  const h=(location.hash||'').slice(1);let id=ids.includes(h)?h:'home';if(id==='technology'&&!techOn)id='home';
  ids.forEach(v=>document.getElementById(v).classList.toggle('on',v===id));
  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id));
  window.scrollTo(0,0);
  document.title=T[id]+'Biomolecular Analysis and Characterization';
+ closeMenu();
 }
 addEventListener('hashchange',show);show();
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
