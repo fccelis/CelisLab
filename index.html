@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fccelis990.github.io/CelisLab/">
 <meta property="og:description" content="Research group working at the interface of analytical chemistry and molecular biochemistry: quantitative proteomics, functional nanomaterials and environmental biomolecule characterization.">
-<meta property="og:image" content="https://fccelis990.github.io/CelisLab/images/og-small.png">
+<meta property="og:image" content="https://fccelis990.github.io/CelisLab/images/og-thumb.png">
 <meta property="og:image:width" content="256">
 <meta property="og:image:height" content="256">
 <meta property="og:image:alt" content="Group logo">
@@ -88,14 +88,14 @@ h2.sh{font-size:1.7rem;margin-bottom:1.2rem}
 .lead{color:var(--muted);margin:0 0 2.5rem}
 .lead.hl{color:var(--deep);font-weight:600;font-size:1.1rem}
 .sub{font-family:var(--serif);font-size:clamp(1.2rem,2.4vw,1.6rem);color:var(--accent);margin:0 0 1.6rem;line-height:1.3;text-wrap:balance}
-.row{display:grid;grid-template-columns:260px 1fr;gap:4rem;align-items:center;padding:4rem 0;border-top:1px solid var(--line)}
-.row.alt{grid-template-columns:1fr 260px}.row.alt .fg{order:2}
+.row{display:grid;grid-template-columns:260px minmax(0,600px);justify-content:start;gap:4rem;align-items:center;padding:4rem 0;border-top:1px solid var(--line)}
+.row.alt{grid-template-columns:minmax(0,600px) 260px;justify-content:end}.row.alt .fg{order:2}
 .row.noimg,.row.noimg.alt{grid-template-columns:1fr}
 .fg{width:250px;height:250px;border-radius:50%;display:grid;place-items:center;margin:auto;background:radial-gradient(circle at 30% 25%,color-mix(in srgb,var(--k) 24%,transparent),color-mix(in srgb,var(--k) 6%,transparent))}
 .n{font-family:var(--serif);color:var(--k);letter-spacing:.12em;font-size:1rem;margin-bottom:.5rem}
 .row h3{font-size:1.9rem;margin-bottom:.8rem}.row p{font-size:1.08rem}
-.row p{margin:0;color:var(--muted);max-width:52ch}
-.row p.why{margin-top:1.1rem;font-size:.9rem;line-height:1.6;color:var(--text);max-width:62ch}
+.row p{margin:0;color:var(--muted);max-width:none}
+.row p.why{margin-top:1.1rem;font-size:.9rem;line-height:1.6;color:var(--text);max-width:none}
 .why b{display:block;color:var(--k);font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:.76rem;margin-bottom:.15rem}
 .fig{width:100%;max-width:215px;height:auto;color:var(--accent)}
 .fig .l{fill:none;stroke:currentColor;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
