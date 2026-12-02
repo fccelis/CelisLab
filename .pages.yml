@@ -19,7 +19,7 @@ content:
             label: Tag
             type: select
             options:
-              values: [News, Paper, Open position, Award, Outreach, Team, Event]
+              values: [Lab life, News, Publications, Open positions, Awards, Outreach, Team, Events and meetings]
           - { name: text, label: Text, type: text }
           - { name: image, label: Photo (optional), type: image }
           - { name: link, label: Link (optional), type: string }
