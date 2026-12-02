@@ -3,20 +3,24 @@
   "intro": "Our group provides access to specialized equipment and services.",
   "instruments": [
     {
-      "name": "Liquid Chromatography",
+      "name": "Liquid Chromatography (HPLC)",
       "model": "Thermo Vanquish Neo",
-      "description": "- Chromatographic separation of biomolecules\n- Online phosphopeptide enrichment",
+      "description": "Our HPLC system with UV-Vis detection is used for the chromatographic analysis of biomolecules and other compounds that can be separated by liquid chromatography. Applications include protein separation by size-exclusion chromatography, online enrichment of phosphopeptides, and quantification and method validation using calibration standards.",
       "image": "images/vanquish-duo-2000x2000.jpg-650.webp"
     },
     {
-      "name": "Protein gel electrophoresis",
-      "model": "Bio-Rad Mino Protean 4-cell",
-      "description": "- Polyacrylamide gel electrophoresis for the analysis of proteins",
+      "name": "Polyacrylamide gel electrophoresis (PAGE)",
+      "model": "Bio-Rad Mini Protean 4-cell",
+      "description": "Gel-based separation of proteins by size, used to assess sample quality and purity and to monitor sample preparation steps.",
       "image": "images/PCR-and-Real-Time-PCR-Educational-Kits.png"
     },
     {
       "name": "Total Protein Determination",
       "description": "Quantification of total protein content through colorimetric detection:\n- Bradford, BCA and Lowry Assay"
+    },
+    {
+      "name": "Preparative proteomics",
+      "description": "Sample preparation workflows for proteomics, including purification by solid-phase extraction (SPE) and controlled proteolytic digestion. We adapt protocols to different sample types to improve peptide recovery and reproducibility before analysis."
     }
   ]
 }
