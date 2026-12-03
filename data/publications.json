@@ -15,7 +15,7 @@
       "link": "https://doi.org/10.1016/j.greeac.2025.100305",
       "authors": "Ortiz-Gómez I, **Celis FC**, Costa-Fernández JM, Fernández-Lodeiro C, Lodeiro C, Fernández-Lodeiro J.",
       "journal": "Green Analytical Chemistry",
-      "highlight": "**Test of highlighted text**: https://doi.org/10.1016/j.greeac.2025.100305"
+      "highlight": "[**Test of highlighted text**](https://doi.org/10.1016/j.greeac.2025.100305)"
     },
     {
       "year": 2025,
