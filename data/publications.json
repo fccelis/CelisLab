@@ -5,14 +5,17 @@
       "title": "Advanced (nano)material-based enrichment strategies for quantitative phosphoproteomics analysis by mass spectrometry",
       "link": "https://doi.org/10.1007/978-3-032-21638-0_3",
       "authors": "Ortiz-Gómez I, **Celis FC***",
-      "journal": "Emerging Sample Treatments in Proteomics. Advances in Experimental Medicine and Biology"
+      "journal": "Emerging Sample Treatments in Proteomics. Advances in Experimental Medicine and Biology",
+      "highlight": "**Test of highlighted text** · Test to see if it is properly formatted",
+      "highlightLink": "https://fccelis.github.io/CelisLab/#home"
     },
     {
       "year": 2025,
       "title": "Seed-directed growth of gold nanostars on paper via inkjet-printing for the development of a sensitive glucose sensor",
       "link": "https://doi.org/10.1016/j.greeac.2025.100305",
       "authors": "Ortiz-Gómez I, **Celis FC**, Costa-Fernández JM, Fernández-Lodeiro C, Lodeiro C, Fernández-Lodeiro J.",
-      "journal": "Green Analytical Chemistry"
+      "journal": "Green Analytical Chemistry",
+      "highlight": "**Test of highlighted text**: https://doi.org/10.1016/j.greeac.2025.100305"
     },
     {
       "year": 2025,
