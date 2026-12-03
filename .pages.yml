@@ -62,6 +62,8 @@ content:
           - { name: image, label: Image (optional – graphical abstract or journal cover), type: image }
           - { name: authors, label: Authors (put your name between ** **), type: string }
           - { name: journal, label: Journal, type: string }
+          - { name: highlight, label: "Highlight (optional): award, cover, media mention… Use **bold**, *italic*, [text](https://link)", type: text }
+          - { name: highlightLink, label: "Highlight link (optional): makes the whole highlight clickable", type: string }
   - name: research
     label: Research
     type: file
