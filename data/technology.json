@@ -4,7 +4,7 @@
   "instruments": [
     {
       "name": "Liquid Chromatography (HPLC)",
-      "model": "Thermo Vanquish Neo",
+      "model": "Thermo Vanquish Core",
       "description": "Our HPLC system with UV-Vis detection is used for the chromatographic analysis of biomolecules and other compounds that can be separated by liquid chromatography. Applications include protein separation by size-exclusion chromatography, online enrichment of phosphopeptides, and compound quantification and method validation using calibration standards.",
       "image": "images/Vanquish-TCC-Open-1920x1080.jpg-650.webp"
     },
