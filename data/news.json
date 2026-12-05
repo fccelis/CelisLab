@@ -3,8 +3,47 @@
     {
       "title": "New website available",
       "date": "2026-11-20",
-      "tag": "Lab news",
+      "tag": [
+        "Lab news"
+      ],
       "text": "We are excited to share our new website, where you can discover more about our research, team and activities."
+    },
+    {
+      "title": "Test News",
+      "date": "2026-12-05",
+      "tag": [
+        "Publications",
+        "Lab news"
+      ],
+      "text": "Esta obra filosófica, también conocida como En los extremos del bien y del mal, se dividió en cinco libros. ",
+      "image": "images/Metapg2.png"
+    },
+    {
+      "title": "Test news",
+      "date": "2026-12-05",
+      "tag": [
+        "Outreach",
+        "Publications"
+      ],
+      "text": "Esta obra filosófica, también conocida como En los extremos del bien y del mal, se dividió en cinco libros. "
+    },
+    {
+      "title": "El Lorem Ipsum que conocemos hoy se deriva de partes del primer libro Liber Primus ",
+      "date": "2026-12-05",
+      "tag": [
+        "Media coverage"
+      ],
+      "text": "Esta obra filosófica, también conocida como En los extremos del bien y del mal, se dividió en cinco libros. ",
+      "image": "images/vanquish-duo-2000x2000.jpg-650.webp"
+    },
+    {
+      "title": "Finibus bonorum et malorum",
+      "date": "2026-12-05",
+      "tag": [
+        "Events and meetings"
+      ],
+      "text": "Esta obra filosófica, también conocida como En los extremos del bien y del mal, se dividió en cinco libros. ",
+      "image": "images/logo-1-1-e1794323492793.png"
     }
   ]
 }
