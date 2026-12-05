@@ -22,5 +22,13 @@
       "name": "Preparative proteomics",
       "description": "Sample preparation workflows for proteomics, including purification by solid-phase extraction (SPE) and controlled proteolytic digestion. We adapt protocols to different sample types to improve peptide recovery and reproducibility before analysis."
     }
+  ],
+  "datasets": [
+    {
+      "name": "Test",
+      "description": "Test Text",
+      "platform": "GitHub",
+      "link": "https://fccelis.github.io/CelisLab/#research"
+    }
   ]
 }
