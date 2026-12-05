@@ -1,5 +1,5 @@
 {
-  "publish": false,
+  "publish": true,
   "intro": "Our group provides access to specialized equipment and services.",
   "instruments": [
     {
@@ -15,12 +15,20 @@
       "image": "images/SDS-PAGE.jpg"
     },
     {
-      "name": "Total Protein Determination",
-      "description": "Quantification of total protein content through colorimetric detection:\n- Bradford, BCA and Lowry Assay"
+      "name": "Nanoparticle synthesis",
+      "description": "Hydrothermal synthesis of nanomaterials"
     },
     {
       "name": "Preparative proteomics",
       "description": "Sample preparation workflows for proteomics, including purification by solid-phase extraction (SPE) and controlled proteolytic digestion. We adapt protocols to different sample types to improve peptide recovery and reproducibility before analysis."
+    }
+  ],
+  "datasets": [
+    {
+      "name": "Name of the publication",
+      "description": "Type of content in the repository",
+      "platform": "GitHub",
+      "link": "https://fccelis.github.io/CelisLab/#research"
     }
   ]
 }
