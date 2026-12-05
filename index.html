@@ -123,6 +123,14 @@ h2.sh{font-size:1.7rem;margin-bottom:1.2rem}
 .tk .tm{display:block;color:var(--accent);font-size:.9rem;font-weight:500;margin-bottom:.4rem}
 .tk p{margin:0;color:var(--muted);text-align:justify;hyphens:none;white-space:pre-line}
 .tcta{margin-top:3.5rem}
+.tk p.dl{margin-top:.9rem}
+.tk .btn{padding:.5rem 1.1rem;font-size:.9rem}
+.where{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+.wtxt p{margin:0 0 1.7rem;color:var(--muted)}
+.wtxt b{display:block;color:var(--accent);font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:.76rem;margin-bottom:.15rem}
+.wmedia{display:grid;gap:1.25rem}
+.wmedia .ph{height:280px}
+@media (max-width:760px){.where{grid-template-columns:1fr}}
 @media (max-width:760px){.tk.has{grid-template-columns:1fr}.tk .pi{width:144px}}
 .prj.has{display:grid;grid-template-columns:1fr 115px;gap:1.5rem;align-items:start}
 .prj.has .pi img{max-height:115px}
@@ -164,7 +172,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;paddi
 </svg>
 <header><div class="bar">
 <a class="brand" href="#home" aria-label="Home"><img src="images/logo.webp" alt="Group logo"></a>
-<nav id="nav"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#team">Team</a><a href="#news">News</a><a href="#technology" id="nav-tech" hidden>Technology</a><a href="#contact">Contact</a></nav>
+<nav id="nav"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#team">Team</a><a href="#news">News</a><a href="#resources" id="nav-res" hidden>Resources</a><a href="#contact">Contact</a></nav>
 <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
 </div></header>
 
@@ -195,11 +203,12 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;paddi
 <div id="transfer-wrap" hidden><h2 class="sh" style="margin-top:5rem">Technological Transfer</h2><div id="transfer"></div></div>
 </div></section>
 
-<section class="view" id="technology"><div class="wrap page">
-<h1>Technology</h1>
+<section class="view" id="resources"><div class="wrap page">
+<h1>Resources</h1>
 <p class="lead" id="t-intro" hidden></p>
-<div id="t-instr-wrap" hidden><h2 class="sh">Instruments &amp; technologies</h2><div id="t-instr"></div></div>
-<div class="tcta"><a class="btn g" href="#contact">Interested in our services? Get in touch</a></div>
+<div id="t-instr-wrap" hidden><h2 class="sh">Technologies &amp; Services</h2><div id="t-instr"></div></div>
+<div id="d-wrap" hidden><h2 class="sh" style="margin-top:4rem">Datasets</h2><div id="d-list"></div></div>
+<div class="tcta"><a class="btn g" href="#contact">Interested in our technologies or services? Get in touch</a></div>
 </div></section>
 
 <section class="view" id="publications"><div class="wrap page">
@@ -222,34 +231,39 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;paddi
 
 <section class="view" id="contact"><div class="wrap page">
 <h1>Contact</h1>
-<p class="lead hl" style="margin:1.75rem 0 .9rem;font-size:1rem">We are always happy to hear from prospective students, postdocs and collaborators.</p>
-<p class="lead hl" style="margin-bottom:.9rem;font-size:1rem">We are also open to hosting Erasmus+, Bachelor’s and Master’s thesis students (TFG/TFM).</p>
-<p class="lead hl" style="font-size:1rem;margin-bottom:4.5rem">Tell us about your interests and we will find a project that fits.</p>
-<div class="cols">
-<div><h2>Join the group</h2><p style="color:var(--muted)">If you are interested in our research, send us a short message including:</p>
-<ul><li>A brief introduction and your background</li><li>Your CV</li><li>The topics you would like to work on</li></ul></div>
-<div class="info"><h2>Get in touch</h2>
+<p class="lead" style="margin-bottom:1.1rem">Our group brings together analytical chemistry, chromatography and mass spectrometry, nanomaterial synthesis, biochemistry and quantitative method development to study proteins, proteoforms and other biomolecules in complex samples. You can find more details in <a href="#research">Research</a>.</p>
+<p class="lead" style="margin-bottom:3.5rem">We look for curious, collaborative people interested in quantitative proteomics and metabolomics, functional nanomaterials for biochemical and biomedical applications, or the characterization of environmental biomolecules. No specific prerequisites are required beyond enthusiasm for learning and a strong work ethic.</p>
+<h2 class="sh">Join our team</h2>
+<p class="lead hl" style="margin:0 0 .9rem;font-size:1rem">We are always happy to hear from prospective students, postdocs and collaborators. Contact us to discuss research topics and funding opportunities.</p>
+<p class="lead hl" style="margin:0 0 1.8rem;font-size:1rem">We also welcome Bachelor’s and Master’s thesis students (TFG/TFM), Erasmus+ trainees and students interested in an internship.</p>
+<p class="lead" style="margin-bottom:4.5rem">If you are interested in our research, send us a short introduction, your CV and the topics that interest you. Open positions are announced in <a href="#news">News</a>.</p>
+<h2 class="sh">Where to find us</h2>
+<div class="where">
+<div class="wtxt">
+<p><b>Postal address</b>Instituto de Biomedicina y Biotecnología de Cantabria (IBBTEC)<br>C/ Albert Einstein 22 (PCTCAN)<br>39011 Santander, Spain</p>
 <p><b>Email</b><a href="mailto:calderonf@unican.es">calderonf@unican.es</a></p>
-<p><b>Address</b>Instituto de Biomedicina y Biotecnología de Cantabria (IBBTEC)<br>C/ Albert Einstein 22 (PCTCAN)<br>39011 Santander, Spain</p></div>
+<p><b>Phone</b>+34 942 20 3928</p>
 </div>
-<div class="cols" style="margin-top:3rem">
+<div class="wmedia">
 <div class="ph"><img src="images/building.jpg" alt="Building" style="width:100%;height:100%;object-fit:cover" onerror="this.parentNode.innerHTML='<span>Photo of the building<br><small>(add images/building.jpg)</small></span>'"></div>
 <div class="ph"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2896.419822242017!2d-3.8755010239422583!3d43.45183177111234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4948512cf9eabb%3A0xed5cd51775cdea23!2sInstituto%20de%20Biomedicina%20y%20Biotecnolog%C3%ADa%20de%20Cantabria%20(IBBTEC)!5e0!3m2!1ses!2ses!4v1795806576616!5m2!1ses!2ses" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-</div></div></section>
+</div>
+</div>
+</div></section>
 </main>
 <footer><div class="wrap">© 2026 Biomolecular Analysis and Characterization Group</div></footer>
 
 <script>
 (function(){
-const ids=['home','research','publications','team','news','technology','contact'];
+const ids=['home','research','publications','team','news','resources','contact'];
 let techOn=false;
-const T={home:'',research:'Research · ',technology:'Technology · ',publications:'Publications · ',team:'Team · ',news:'News · ',contact:'Contact · '};
+const T={home:'',research:'Research · ',resources:'Resources · ',publications:'Publications · ',team:'Team · ',news:'News · ',contact:'Contact · '};
 const bg=document.getElementById('burger'),nv=document.getElementById('nav');
 function closeMenu(){nv.classList.remove('open');bg.setAttribute('aria-expanded','false')}
 bg.addEventListener('click',()=>{const o=nv.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
 addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
 function show(){
- const h=(location.hash||'').slice(1);let id=ids.includes(h)?h:'home';if(id==='technology'&&!techOn)id='home';
+ const h=(location.hash||'').slice(1);let id=ids.includes(h)?h:'home';if(id==='resources'&&!techOn)id='home';
  ids.forEach(v=>document.getElementById(v).classList.toggle('on',v===id));
  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id));
  window.scrollTo(0,0);
@@ -260,24 +274,26 @@ addEventListener('hashchange',show);show();
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const img=p=>String(p||'').replace(/^\/+/,'');
 const lnk=u=>{u=String(u||'').trim();return !u?'':/^https?:\/\//i.test(u)?u:'https://'+u};
-const get=f=>fetch('data/'+f+'.json').then(r=>r.json()).catch(()=>({}));
+const get=f=>fetch('data/'+f+'.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({}));
 const set=(id,h)=>{const e=document.getElementById(id);if(e)e.innerHTML=h};
 const fmt=d=>{const x=new Date(d);return isNaN(x)?'':x.toLocaleDateString('en-GB',{month:'short',year:'numeric'}).toUpperCase()};
 
 get('news').then(d=>{
  const a=(d.items||[]).slice().sort((x,y)=>new Date(y.date)-new Date(x.date));
+ const tg=n=>Array.isArray(n.tag)?n.tag.filter(Boolean):(n.tag?[n.tag]:[]);
  const card=n=>{
   const t=n.link?`<a href="${esc(lnk(n.link))}" target="_blank" rel="noopener">${esc(n.title)}</a>`:esc(n.title);
-  return `<article class="nw${n.image?' has':''}" data-tag="${esc(n.tag)}">${n.image?`<div class="ni"><img src="${esc(img(n.image))}" alt=""></div>`:''}<div><time>${fmt(n.date)}</time>${n.tag?`<span class="tg">${esc(n.tag)}</span>`:''}<h3>${t}</h3><p>${esc(n.text)}</p></div></article>`;
+  return `<article class="nw${n.image?' has':''}" data-tag="${esc(tg(n).join('|'))}">${n.image?`<div class="ni"><img src="${esc(img(n.image))}" alt=""></div>`:''}<div><time>${fmt(n.date)}</time>${tg(n).map(x=>`<span class="tg">${esc(x)}</span>`).join('')}<h3>${t}</h3><p>${esc(n.text)}</p></div></article>`;
  };
  set('homenews',a.slice(0,4).map(card).join(''));
  set('newslist',a.map(card).join(''));
- const tags=[...new Set(a.map(n=>n.tag).filter(Boolean))],fb=document.getElementById('filters');
+ const ORD=['Lab news','Lab life','Publications','Media coverage','Open positions','Awards','Outreach','Events and meetings'],ko=t=>ORD.indexOf(t)<0?99:ORD.indexOf(t);
+ const tags=[...new Set(a.flatMap(tg))].sort((x,y)=>ko(x)-ko(y)),fb=document.getElementById('filters');
  fb.innerHTML='';
  if(tags.length>1)['All',...tags].forEach((t,i)=>{
   const b=document.createElement('button');b.type='button';b.className='chip'+(i?'':' on');b.textContent=t;
   b.onclick=()=>{[...fb.children].forEach(c=>c.classList.toggle('on',c===b));
-   document.querySelectorAll('#newslist .nw').forEach(n=>n.style.display=(!i||n.dataset.tag===t)?'':'none')};
+   document.querySelectorAll('#newslist .nw').forEach(n=>n.style.display=(!i||n.dataset.tag.split('|').includes(t))?'':'none')};
   fb.appendChild(b);
  });
 });
@@ -320,16 +336,21 @@ get('research').then(d=>{
 
 get('technology').then(d=>{
  if(d.publish!==true)return;
- techOn=true;document.getElementById('nav-tech').hidden=false;
+ techOn=true;document.getElementById('nav-res').hidden=false;
  const tag=c=>c?`<span class="tg">${esc(c)}</span>`:'';
- const ins=d.instruments||[];
+ const ins=d.instruments||[],ds=d.datasets||[];
  if(d.intro){set('t-intro',esc(d.intro));document.getElementById('t-intro').hidden=false}
  set('t-instr',ins.map(i=>{
   const b=`<div>${tag(i.category)}<h3>${esc(i.name)}</h3>${i.model?`<span class="tm">${esc(i.model)}</span>`:''}${i.description?`<p>${esc(i.description)}</p>`:''}</div>`;
   return i.image?`<div class="tk has">${b}<div class="pi"><img src="${esc(img(i.image))}" alt="${esc(i.name)}" loading="lazy"></div></div>`:`<div class="tk">${b}</div>`;
  }).join(''));
  document.getElementById('t-instr-wrap').hidden=!ins.length;
- if(location.hash==='#technology')show();
+ set('d-list',ds.map(x=>{
+  const pf=x.platform||'',lb=pf&&pf!=='Other'?'Open on '+pf:'Open repository';
+  return `<div class="tk"><div>${pf&&pf!=='Other'?`<span class="tg">${esc(pf)}</span>`:''}<h3>${esc(x.name)}</h3>${x.description?`<p>${esc(x.description)}</p>`:''}${x.link?`<p class="dl"><a class="btn s" href="${esc(lnk(x.link))}" target="_blank" rel="noopener">${esc(lb)}</a></p>`:''}</div></div>`;
+ }).join(''));
+ document.getElementById('d-wrap').hidden=!ds.length;
+ if(location.hash==='#resources')show();
 });
 
 get('transfer').then(d=>{
