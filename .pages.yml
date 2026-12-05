@@ -16,9 +16,21 @@ content:
           - { name: title, label: Title, type: string }
           - { name: date, label: Date, type: date }
           - name: tag
-            label: Tag
+            label: Categories (you can choose more than one)
             type: select
+            description: |
+              Guía de categorías (solo para ti, no se ve en la web):
+              • Lab news: gente que se une o se va, nueva web, proyectos concedidos, tesis defendidas.
+              • Lab life: actividades no científicas del grupo (salidas de campo, celebraciones...).
+              • Publications: nuevas publicaciones y artículos.
+              • Media coverage: apariciones o entrevistas en medios, y comentarios en medios y revistas sobre la investigación del grupo.
+              • Open positions: nuevas posiciones.
+              • Awards: premios concedidos.
+              • Outreach: participación en actividades y publicaciones de divulgación.
+              • Events and meetings: congresos científicos (charlas, posters...).
+              Si una noticia encaja en dos (por ejemplo, una aparición en medios por un premio), marca las dos.
             options:
+              multiple: true
               values: [Lab news, Lab life, Publications, Media coverage, Open positions, Awards, Outreach, Events and meetings]
           - { name: text, label: Text, type: text }
           - { name: image, label: Photo (optional), type: image }
@@ -130,29 +142,33 @@ content:
           - { name: duration, label: Duration, type: string }
           - { name: image, label: Image (optional – e.g. company logo), type: image }
   - name: technology
-    label: Technology
+    label: Resources
     type: file
     path: data/technology.json
     format: json
     fields:
-      - { name: publish, label: Publish this section, type: boolean }
+      - { name: publish, label: Publish this section (Resources page), type: boolean }
       - { name: intro, label: Introduction, type: text }
       - name: instruments
-        label: Instruments & technologies
+        label: Technologies & Services
         type: object
         list: true
         fields:
           - { name: name, label: Name, type: string }
           - { name: model, label: Manufacturer / model (optional), type: string }
-          - { name: description, label: Description, type: text }
+          - { name: description, label: Description (include the services it supports), type: text }
           - { name: category, label: Category (optional), type: string }
           - { name: image, label: Photo (optional), type: image }
-      - name: services
-        label: Services
+      - name: datasets
+        label: Datasets
         type: object
         list: true
         fields:
-          - { name: title, label: Title, type: string }
-          - { name: description, label: Description, type: text }
-          - { name: category, label: Category (optional), type: string }
-          - { name: link, label: Link (optional), type: string }
+          - { name: name, label: Name, type: string }
+          - { name: description, label: Description (optional), type: text }
+          - name: platform
+            label: Platform (optional)
+            type: select
+            options:
+              values: [GitHub, Zenodo, Figshare, Other]
+          - { name: link, label: Link to the repository (URL), type: string }
