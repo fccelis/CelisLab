@@ -20,7 +20,7 @@ content:
             type: select
             description: |
               Guía de categorías (solo para ti, no se ve en la web):
-              • Lab news: gente que se une o se va, nueva web, proyectos concedidos, tesis defendidas.
+              • Lab news: gente que se une o se va, actualizaciones en web, proyectos concedidos, tesis defendidas.
               • Lab life: actividades no científicas del grupo (salidas de campo, celebraciones...).
               • Publications: nuevas publicaciones y artículos.
               • Media coverage: apariciones o entrevistas en medios, y comentarios en medios y revistas sobre la investigación del grupo.
