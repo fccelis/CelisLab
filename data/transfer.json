@@ -4,7 +4,8 @@
       "title": "Title of the project",
       "reference": "Ref.",
       "funding": "Company",
-      "duration": "2026-2027"
+      "duration": "2026-2027",
+      "image": "images/favicon.png"
     },
     {
       "title": "Patent title",
