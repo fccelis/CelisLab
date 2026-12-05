@@ -18,10 +18,11 @@
 <meta name="color-scheme" content="light only">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="apple-touch-icon" href="images/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/fraunces-latin-opsz-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{--bg:#fdfefd;--deep:#173d46;--surface:#fff;--text:#1d2433;--muted:#454d5e;--line:#dde5e0;--accent:#0a6f79;--accent-soft:#e0f1f2;--c1:#ff6b5b;--c2:#7c5cff;--c3:#f5a623;--c4:#12b5a6;--c5:#e8559a;--c6:#3b82f6;
 --serif:'Fraunces',Georgia,'Times New Roman',serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light only}
@@ -124,6 +125,7 @@ h2.sh{font-size:1.7rem;margin-bottom:1.2rem}
 .tk p{margin:0;color:var(--muted);text-align:justify;hyphens:none;white-space:pre-line}
 .tcta{margin-top:3.5rem}
 .tk p.dl{margin-top:.9rem}
+#t-instr .tk{padding:2.2rem 0}
 .tk .btn{padding:.5rem 1.1rem;font-size:.9rem}
 .where{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
 .wtxt p{margin:0 0 1.7rem;color:var(--muted)}
@@ -197,18 +199,18 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;paddi
 <p class="sub" id="r-sub"></p>
 <p class="lead" id="r-intro"></p>
 <div id="research-lines"></div>
+<div id="transfer-wrap" hidden style="margin-bottom:5rem"><h2 class="sh" style="margin-top:3rem">Technological Transfer</h2><div id="transfer"></div></div>
 <h2 class="sh" style="margin-top:3rem">Funding</h2>
 <div id="projects"></div>
 <div class="ag" id="agencies"></div>
-<div id="transfer-wrap" hidden><h2 class="sh" style="margin-top:5rem">Technological Transfer</h2><div id="transfer"></div></div>
 </div></section>
 
 <section class="view" id="resources"><div class="wrap page">
 <h1>Resources</h1>
 <p class="lead" id="t-intro" hidden></p>
 <div id="t-instr-wrap" hidden><h2 class="sh">Technologies &amp; Services</h2><div id="t-instr"></div></div>
-<div id="d-wrap" hidden><h2 class="sh" style="margin-top:4rem">Datasets</h2><div id="d-list"></div></div>
 <div class="tcta"><a class="btn g" href="#contact">Interested in our technologies or services? Get in touch</a></div>
+<div id="d-wrap" hidden><h2 class="sh" style="margin-top:4rem">Datasets</h2><div id="d-list"></div></div>
 </div></section>
 
 <section class="view" id="publications"><div class="wrap page">
@@ -231,8 +233,8 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;paddi
 
 <section class="view" id="contact"><div class="wrap page">
 <h1>Contact</h1>
-<p class="lead" style="margin-bottom:1.1rem">Our group brings together biochemical analysis, quantitative method development and nanomaterial synthesis to study proteins, proteoforms and other biomolecules in complex samples. You can find more details in <a href="#research">Research</a>.</p>
-<p class="lead" style="margin-bottom:3.5rem">We look for curious, collaborative people interested in quantitative proteomics, functional nanomaterials for biochemical and biomedical applications, or the characterization of environmental biomolecules. No specific prerequisites are required beyond enthusiasm for learning and a strong work ethic.</p>
+<p class="lead" style="margin-bottom:1.1rem">Our group brings together analytical chemistry, chromatography and mass spectrometry, nanomaterial synthesis, biochemistry and quantitative method development to study proteins, proteoforms and other biomolecules in complex samples. You can find more details in <a href="#research">Research</a>.</p>
+<p class="lead" style="margin-bottom:3.5rem">We look for curious, collaborative people interested in quantitative proteomics and metabolomics, functional nanomaterials for biochemical and biomedical applications, or the characterization of environmental biomolecules. No specific prerequisites are required beyond enthusiasm for learning and a strong work ethic.</p>
 <h2 class="sh">Join our team</h2>
 <p class="lead hl" style="margin:0 0 .9rem;font-size:1rem">We are always happy to hear from prospective students, postdocs and collaborators. Contact us to discuss research topics and funding opportunities.</p>
 <p class="lead hl" style="margin:0 0 1.8rem;font-size:1rem">We also welcome Bachelor’s and Master’s thesis students (TFG/TFM), Erasmus+ trainees and students interested in an internship.</p>
