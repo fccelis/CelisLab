@@ -32,9 +32,14 @@ content:
             options:
               multiple: true
               values: [Lab news, Lab life, Publications, Media coverage, Open positions, Awards, Outreach, Events and meetings]
-          - { name: text, label: Text, type: text }
+          - { name: text, label: "Text (use **bold**, *italic* and [text](https://link) for links)", type: text }
           - { name: image, label: Photo (optional), type: image }
-          - { name: link, label: Link (optional), type: string }
+          - name: imageSize
+            label: Photo size (Small if left empty)
+            type: select
+            options:
+              values: [Small, Medium, Large]
+          - { name: link, label: "Link (optional): makes the title clickable", type: string }
   - name: team
     label: Team
     type: file
