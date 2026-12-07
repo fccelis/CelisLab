@@ -7,46 +7,6 @@
         "Lab news"
       ],
       "text": "We are excited to share our new website, where you can discover more about our research, team and activities."
-    },
-    {
-      "title": "Test News",
-      "date": "2026-12-05",
-      "tag": [
-        "Publications",
-        "Lab news"
-      ],
-      "text": "Esta obra filosófica, también conocida como En los extremos del bien y del mal, se dividió en cinco libros. ",
-      "image": "images/5F72191E-7FFD-4BCB-941F-5755C0972C58_1_105_c.jpeg",
-      "imageSize": "Medium",
-      "link": "https://fccelis.github.io/CelisLab/#news"
-    },
-    {
-      "title": "Test news",
-      "date": "2026-12-05",
-      "tag": [
-        "Outreach",
-        "Publications"
-      ],
-      "text": "Esta obra filosófica, también conocida como En los extremos del bien y del mal, se dividió en cinco libros. "
-    },
-    {
-      "title": "El Lorem Ipsum que conocemos hoy se deriva de partes del primer libro Liber Primus ",
-      "date": "2026-12-05",
-      "tag": [
-        "Media coverage"
-      ],
-      "text": "Esta obra filosófica, también conocida como En los extremos del bien y del mal, se dividió en cinco libros. ",
-      "image": "images/vanquish-duo-2000x2000.jpg-650.webp"
-    },
-    {
-      "title": "Finibus bonorum et malorum",
-      "date": "2026-12-05",
-      "tag": [
-        "Events and meetings"
-      ],
-      "text": "Esta obra filosófica, también conocida como En los extremos del bien y del mal, se dividió en cinco libros. ",
-      "image": "images/3B474013-FD69-42F5-8771-CA0557534F0D_1_105_c.jpeg",
-      "imageSize": "Large"
     }
   ]
 }
