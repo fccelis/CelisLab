@@ -5,7 +5,7 @@
     {
       "name": "Liquid Chromatography",
       "model": "Thermo Vanquish Core",
-      "description": "HPLC system with UV-Vis detection. Analysis of biomolecules and other compounds: protein separation, online enrichment of phosphopeptides, compound quantification and method validation using calibration standards."
+      "description": "HPLC-UV-Vis. Analysis of biomolecules and other compounds: protein separation, online enrichment of phosphopeptides, compound quantification and method validation using calibration standards."
     },
     {
       "name": "Polyacrylamide gel electrophoresis (PAGE)",
@@ -18,7 +18,7 @@
     },
     {
       "name": "Preparative proteomics",
-      "description": "Sample preparation workflows for proteomics, including purification by solid-phase extraction (SPE) and controlled proteolytic digestion. We adapt protocols to different sample types to improve peptide recovery and reproducibility before analysis."
+      "description": "Sample preparation workflows for proteomics, including purification by solid-phase extraction (SPE) and controlled proteolytic digestion."
     }
   ]
 }
