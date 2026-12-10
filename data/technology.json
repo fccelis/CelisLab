@@ -3,8 +3,8 @@
   "intro": "Our group provides access to specialized equipment and services.",
   "instruments": [
     {
-      "name": "HPLC-UV/Vis",
-      "description": "Liquid chromatographic separations with UV/Vis detection for method development and quantitative analysis."
+      "name": "Chromatographic analysis",
+      "description": "HPLC separations with UV/Vis detection for method development and quantitative analysis."
     },
     {
       "name": "SDS-PAGE",
