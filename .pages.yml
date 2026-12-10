@@ -57,6 +57,12 @@ content:
           - { name: email, label: Email, type: string }
           - { name: linkedin, label: LinkedIn (URL), type: string }
           - { name: orcid, label: ORCID (ID or URL), type: string }
+          - { name: scholar, label: Google Scholar (URL), type: string }
+          - { name: researchgate, label: ResearchGate (URL), type: string }
+          - { name: github, label: GitHub (user or URL), type: string }
+          - { name: x, label: X (user or URL), type: string }
+          - { name: bluesky, label: Bluesky (handle or URL), type: string }
+          - { name: website, label: Personal website (URL), type: string }
           - { name: teaching, label: Faculty profile (URL), type: string }
           - { name: bio, label: Interests / short text (line breaks are kept), type: text }
           - { name: past, label: Past member, type: boolean }
@@ -155,7 +161,7 @@ content:
       - { name: publish, label: Publish this section (Resources page), type: boolean }
       - { name: intro, label: Introduction, type: text }
       - name: instruments
-        label: Technologies & Services
+        label: Technologies & Services (shown as cards)
         type: object
         list: true
         fields:
@@ -163,7 +169,6 @@ content:
           - { name: model, label: Manufacturer / model (optional), type: string }
           - { name: description, label: Description (include the services it supports), type: text }
           - { name: category, label: Category (optional), type: string }
-          - { name: image, label: Photo (optional), type: image }
       - name: datasets
         label: Datasets
         type: object
