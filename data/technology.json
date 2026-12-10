@@ -4,23 +4,19 @@
   "instruments": [
     {
       "name": "HPLC-UV/Vis",
-      "description": "Liquid chromatographic separations with UV/Vis detection for method development and quantitative analysis.",
-      "category": "Separation & Detection"
+      "description": "Liquid chromatographic separations with UV/Vis detection for method development and quantitative analysis."
     },
     {
       "name": "SDS-PAGE",
-      "description": "Electrophoretic assessment of protein samples, integrity and preparation workflows.",
-      "category": "Protein analysis"
+      "description": "Electrophoretic assessment of protein samples, integrity and preparation workflows."
     },
     {
       "name": "Preparative proteomics",
-      "description": "Protein digestion, peptide clean-up and selective enrichment strategies, including phosphopeptides.",
-      "category": "Sample preparation"
+      "description": "Protein digestion, peptide clean-up and selective enrichment strategies, including phosphopeptides."
     },
     {
       "name": "Nanoparticle synthesis",
-      "description": "Preparation and hydrothermal synthesis of nanomaterials",
-      "category": "Materials synthesis"
+      "description": "Preparation and hydrothermal synthesis of nanomaterials"
     }
   ]
 }
