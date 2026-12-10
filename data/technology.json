@@ -3,16 +3,14 @@
   "intro": "Our group provides access to specialized equipment and services.",
   "instruments": [
     {
-      "name": "Liquid Chromatography (HPLC)",
+      "name": "Liquid Chromatography",
       "model": "Thermo Vanquish Core",
-      "description": "Our HPLC system with UV-Vis detection is used for the chromatographic analysis of biomolecules and other compounds that can be separated by liquid chromatography. Applications include protein separation by size-exclusion chromatography, online enrichment of phosphopeptides, and compound quantification and method validation using calibration standards.",
-      "image": "images/Vanquish-TCC-Open-1920x1080.jpg-650.webp"
+      "description": "HPLC system with UV-Vis detection. Analysis of biomolecules and other compounds: protein separation, online enrichment of phosphopeptides, compound quantification and method validation using calibration standards."
     },
     {
       "name": "Polyacrylamide gel electrophoresis (PAGE)",
       "model": "Bio-Rad Mini Protean 4-cell",
-      "description": "Gel-based separation of proteins by size, used to assess sample quality and purity and to monitor sample preparation steps.",
-      "image": "images/SDS-PAGE.jpg"
+      "description": "Gel-based separation of proteins by size, used to assess sample quality and purity and to monitor sample preparation steps."
     },
     {
       "name": "Nanoparticle synthesis",
