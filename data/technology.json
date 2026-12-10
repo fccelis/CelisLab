@@ -3,9 +3,9 @@
   "intro": "Our group provides access to specialized equipment and services.",
   "instruments": [
     {
-      "name": "Liquid Chromatography",
+      "name": "Liquid Chromatography (HPLC-UV/Vis)",
       "model": "Thermo Vanquish Core",
-      "description": "HPLC-UV-Vis. Analysis of biomolecules and other compounds: protein separation, online enrichment of phosphopeptides, compound quantification and method validation using calibration standards."
+      "description": "Analysis of biomolecules and other compounds: protein separation, online enrichment of phosphopeptides, compound quantification and method validation using calibration standards."
     },
     {
       "name": "Polyacrylamide gel electrophoresis (PAGE)",
