@@ -13,12 +13,12 @@
       "description": "Gel-based separation of proteins by size, used to assess sample quality and purity and to monitor sample preparation steps."
     },
     {
-      "name": "Nanoparticle synthesis",
-      "description": "Hydrothermal synthesis of nanomaterials"
-    },
-    {
       "name": "Preparative proteomics",
       "description": "Sample preparation workflows for proteomics, including purification by solid-phase extraction (SPE) and controlled proteolytic digestion."
+    },
+    {
+      "name": "Nanoparticle synthesis",
+      "description": "Hydrothermal synthesis of nanomaterials"
     }
   ]
 }
