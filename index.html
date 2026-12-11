@@ -22,6 +22,7 @@
 <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:'Newsreader';font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/newsreader-latin-opsz-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Newsreader';font-style:italic;font-weight:200 800;font-display:swap;src:url(fonts/newsreader-latin-opsz-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{--bg:#fdfefd;--deep:#173d46;--surface:#fff;--text:#1d2433;--muted:#454d5e;--line:#dde5e0;--accent:#0a6f79;--accent-soft:#e0f1f2;--c1:#ff6b5b;--c2:#7c5cff;--c3:#f5a623;--c4:#12b5a6;--c5:#e8559a;--c6:#3b82f6;--c7:#2bb673;--c8:#e0742b;
 --serif:'Newsreader',Georgia,'Times New Roman',serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
@@ -120,7 +121,7 @@ h2.sh{font-size:1.7rem;margin-bottom:1.2rem}
 .pub{padding:1rem 0;border-bottom:1px solid var(--line)}
 .pub .t{font-weight:600;text-decoration:none;color:var(--text);font-size:1.08rem}.pub .t:hover{color:var(--accent);text-decoration:underline}
 .pub .au{color:var(--muted);font-size:.95rem;margin-top:.2rem}.pub .au b{color:var(--text)}
-.pub .jr{font-family:var(--serif);font-weight:500;color:var(--deep);font-size:1.05rem;margin-top:.1rem}
+.pub .jr{font-family:var(--serif);font-style:italic;font-weight:500;color:var(--deep);font-size:1.05rem;margin-top:.1rem}
 .pub .hl{margin-top:.8rem;font-size:.83rem;line-height:1.5;color:#2f3748;white-space:pre-line}
 .pub .hl a{color:inherit;text-decoration:none}
 .pub .hl a:hover{color:var(--accent);text-decoration:underline}
@@ -161,6 +162,7 @@ h2.sh{font-size:1.7rem;margin-bottom:1.2rem}
 .grid.team .av{margin:0}
 .grid.team .soc{justify-content:flex-start;margin:.7rem 0 1.3rem}
 .grid.team .bio{text-align:justify;hyphens:none}
+.card p.bio{font-size:.9rem;line-height:1.6;color:var(--text)}
 @media (max-width:700px){.grid.team .card{grid-template-columns:1fr;gap:1.2rem;text-align:center;padding:1.4rem 1.2rem}.grid.team .av{margin:0 auto}.grid.team .soc{justify-content:center}}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.6rem;text-align:center}
 .av{width:257px;height:257px;border-radius:50%;margin:0 auto 1rem;display:grid;place-items:center;font-family:var(--serif);font-size:4.4rem;background:var(--line);color:var(--muted);overflow:hidden}
@@ -191,7 +193,11 @@ nav a:hover{color:var(--accent)}
 .rintro.noimg{grid-template-columns:1fr}
 .rintro h2{font-size:clamp(2rem,4.2vw,2.8rem);line-height:1.12;letter-spacing:-.01em;margin:.1rem 0 1.1rem}
 .rintro p:not(.sub){margin:0;color:var(--muted);font-size:1.08rem;text-align:justify;hyphens:none;white-space:pre-line}
-.rintro .sub{margin:0 0 .7rem}
+.eb{margin:0 0 1.6rem;font-family:var(--sans);font-size:.76rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.rintro .eb{margin:0 0 .9rem}
+.rintro{margin-bottom:4.5rem}
+.msec{margin-bottom:4.5rem}
+.lsec>.eb{margin-bottom:2.4rem}
 .rimg{position:relative;min-height:300px}
 .rimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .row{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:3.5rem;align-items:stretch}
@@ -257,6 +263,7 @@ nav a:hover{color:var(--accent)}
 
 <section class="view" id="research"><div class="pagehead"><div class="wrap">
 <h1>Research</h1>
+<p class="lead" id="r-lead" hidden></p>
 </div></div><div class="wrap page">
 <div id="research-body"></div>
 <div class="dv"><i style="--k:var(--c2)"></i><i style="--k:var(--c4)"></i><i style="--k:var(--c3)"></i></div>
@@ -299,6 +306,7 @@ nav a:hover{color:var(--accent)}
 
 <section class="view" id="contact"><div class="pagehead"><div class="wrap">
 <h1>Contact</h1>
+<p class="lead">We are always happy to hear from motivated students, visiting researchers, and potential collaborators.</p>
 </div></div><div class="wrap page">
 <p class="lead" style="margin-bottom:1.1rem">Our group brings together analytical chemistry, chromatography and mass spectrometry, nanomaterial synthesis, biochemistry and quantitative method development to study proteins, proteoforms and other biomolecules in complex samples. You can find more details in <a href="#research">Research</a>.</p>
 <p class="lead" style="margin-bottom:3.5rem">We look for curious, collaborative people interested in quantitative proteomics and metabolomics, functional nanomaterials for biochemical and biomedical applications, or the characterization of environmental biomolecules. No specific prerequisites are required beyond enthusiasm for learning and a strong work ethic.</p>
@@ -416,12 +424,13 @@ get('research').then(d=>{
  const C={Coral:'var(--c1)',Violet:'var(--c2)',Teal:'var(--c4)',Amber:'var(--c3)',Pink:'var(--c5)',Blue:'var(--c6)'},A=['Coral','Violet','Teal','Amber','Pink','Blue'];
  const IC={Flask:'m-flask',Instrument:'m-instr',Nanomaterial:'m-nano','Sample preparation':'m-prep','Data analysis':'m-data'},KC=['--c4','--c2','--c6','--c1','--c3'];
  const dv='<div class="dv"><i style="--k:var(--c2)"></i><i style="--k:var(--c4)"></i><i style="--k:var(--c3)"></i></div>';
+ const rl=document.getElementById('r-lead');if(rl&&d.lead){rl.textContent=d.lead;rl.hidden=false}
  let h='';
- if(d.headline||d.intro)h+=`<div class="rintro${d.image?'':' noimg'}"><div class="rtx">${d.subtitle?`<p class="sub">${esc(d.subtitle)}</p>`:''}${d.headline?`<h2>${esc(d.headline)}</h2>`:''}${d.intro?`<p>${mdx(d.intro)}</p>`:''}</div>${d.image?`<div class="rimg"><img src="${esc(img(d.image))}" alt=""></div>`:''}</div>`;
+ if(d.headline||d.intro)h+=`<div class="rintro${d.image?'':' noimg'}"><div class="rtx">${d.subtitle?`<p class="eb">${esc(d.subtitle)}</p>`:''}${d.headline?`<h2>${esc(d.headline)}</h2>`:''}${d.intro?`<p>${mdx(d.intro)}</p>`:''}</div>${d.image?`<div class="rimg"><img src="${esc(img(d.image))}" alt=""></div>`:''}</div>`;
  const ms=d.methods||[];
- if(ms.length)h+=(h?dv:'')+`<h2 class="sh">${esc(d.methodsTitle||'What we do')}</h2><div class="methods">${ms.map((m,i)=>`<div class="mt" style="--k:var(${KC[i%5]})"><div class="mc"><svg class="mi"><use href="#${IC[m.icon]||'m-flask'}"/></svg></div><p>${esc(m.title)}</p></div>`).join('')}</div>`;
+ if(ms.length)h+=`<div class="msec"><p class="eb">${esc(d.methodsTitle||'What we do')}</p><div class="methods">${ms.map((m,i)=>`<div class="mt" style="--k:var(${KC[i%5]})"><div class="mc"><svg class="mi"><use href="#${IC[m.icon]||'m-flask'}"/></svg></div><p>${esc(m.title)}</p></div>`).join('')}</div></div>`;
  const ls=d.lines||[];
- if(ls.length)h+=(h?dv:'')+ls.map((l,i)=>`<div class="row${i%2?' alt':''}${l.image?'':' noimg'}" style="--k:${C[l.color]||C[A[i%A.length]]}">${l.image?`<div class="rimg"><img src="${esc(img(l.image))}" alt="${esc(l.title)}"></div>`:''}<div class="rtx"><h3>${esc(l.title)}</h3><p>${mdx(l.description)}</p>${l.why?`<p class="why"><b>Why it matters</b>${mdx(l.why)}</p>`:''}</div></div>`).join(dv);
+ if(ls.length)h+=`<div class="lsec">${d.linesTitle===''?'':`<p class="eb">${esc(d.linesTitle||'Questions we work on')}</p>`}${ls.map((l,i)=>`<div class="row${i%2?' alt':''}${l.image?'':' noimg'}" style="--k:${C[l.color]||C[A[i%A.length]]}">${l.image?`<div class="rimg"><img src="${esc(img(l.image))}" alt="${esc(l.title)}"></div>`:''}<div class="rtx"><h3>${esc(l.title)}</h3><p>${mdx(l.description)}</p>${l.why?`<p class="why"><b>Why it matters</b>${mdx(l.why)}</p>`:''}</div></div>`).join(dv)}</div>`;
  set('research-body',h);
 });
 
