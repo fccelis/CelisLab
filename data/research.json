@@ -31,7 +31,7 @@
       "title": "Proteolysis",
       "description": "We explore new proteolytic materials to enhance the efficiency of protein digestion and peptide generation, opening alternative routes for proteomics workflows.",
       "why": "Quantitative proteomics often relies on relative rather than truly absolute measurements. Protein digestion is one of the key steps limiting quantitative accuracy, as conventional enzymatic digestion is intrinsically sensitive to protein structure, the surrounding environment, and reaction conditions, often resulting in incomplete cleavage and biased peptide recovery. Faster, more reproducible digestion improves the coverage and reliability of proteomic analyses.",
-      "image": "images/Linea 1.svg"
+      "image": "images/Linea 1-1.svg"
     },
     {
       "title": "Selective enrichment of PTMs",
