@@ -83,6 +83,7 @@ content:
     path: data/research.json
     format: json
     fields:
+      - { name: lead, label: Page subtitle (under the title Research), type: string }
       - { name: subtitle, label: Intro - small tagline (optional), type: string }
       - { name: headline, label: Intro - title, type: string }
       - { name: intro, label: Intro - text, type: text }
@@ -99,6 +100,7 @@ content:
             type: select
             options:
               values: [Flask, Instrument, Nanomaterial, Sample preparation, Data analysis]
+      - { name: linesTitle, label: Research lines - section title, type: string }
       - name: lines
         label: Research lines (order = order on the web)
         type: object
