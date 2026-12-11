@@ -97,27 +97,20 @@ h2.sh{font-size:1.7rem;margin-bottom:1.2rem}
 .nw p a{color:var(--accent);text-decoration:none}
 .nw p a:hover{text-decoration:underline}.nw p{margin:0;color:var(--muted);font-size:.98rem}
 .page{padding:3.2rem 1.5rem 5rem;max-width:1088px}
-.pagehead{padding:4.2rem 0 3rem;border-bottom:1px solid var(--line);background:radial-gradient(640px 300px at 94% -30%,color-mix(in srgb,var(--c2) 15%,transparent),transparent 70%),radial-gradient(560px 280px at 0% 130%,color-mix(in srgb,var(--c4) 17%,transparent),transparent 70%)}
+.pagehead{padding:4.4rem 0 3.2rem;border-bottom:1px solid color-mix(in srgb,var(--accent) 22%,var(--line));background:radial-gradient(620px 320px at 96% -25%,color-mix(in srgb,var(--c2) 30%,transparent),transparent 72%),radial-gradient(560px 300px at 3% 135%,color-mix(in srgb,var(--c4) 30%,transparent),transparent 72%),radial-gradient(420px 220px at 60% 150%,color-mix(in srgb,var(--c1) 18%,transparent),transparent 75%),color-mix(in srgb,var(--accent) 5%,var(--bg))}
+.pagehead .lead a{color:var(--deep);font-weight:600;text-decoration:underline}
 .pagehead .wrap{max-width:1088px}
 .pagehead h1{font-size:clamp(2.5rem,5.6vw,3.9rem);line-height:1.08;letter-spacing:-.015em;margin:0 0 1.3rem}
-.pagehead h1::after{content:"";display:block;width:56px;height:4px;border-radius:4px;margin-top:1.1rem;background:linear-gradient(90deg,var(--c2),var(--c4))}
+.pagehead h1::after{content:"";display:block;width:72px;height:5px;border-radius:5px;margin-top:1.2rem;background:linear-gradient(90deg,var(--c2),var(--c4))}
 .pagehead .lead{margin:0 0 1rem}
 .pagehead .lead:last-child,.pagehead .sub:last-child{margin-bottom:0}
 .lead{color:var(--muted);margin:0 0 2.5rem}
 .lead.hl{color:var(--deep);font-weight:600;font-size:1.1rem}
 .sub{font-family:var(--serif);font-size:clamp(1.2rem,2.4vw,1.6rem);color:var(--accent);margin:0 0 1.2rem;line-height:1.3;text-wrap:balance}
-.row{display:grid;grid-template-columns:260px minmax(0,600px);justify-content:start;gap:4rem;align-items:center;padding:4rem 0;border-top:1px solid var(--line)}
-.row.alt{grid-template-columns:minmax(0,600px) 260px;justify-content:end}.row.alt .fg{order:2}
-.row.noimg,.row.noimg.alt{grid-template-columns:1fr}
-.fg{width:250px;height:250px;border-radius:50%;display:grid;place-items:center;margin:auto;background:radial-gradient(circle at 30% 25%,color-mix(in srgb,var(--k) 24%,transparent),color-mix(in srgb,var(--k) 6%,transparent))}
-.n{font-family:var(--serif);color:var(--k);letter-spacing:.12em;font-size:1rem;margin-bottom:.5rem}
 .row h3{font-size:1.9rem;margin-bottom:.8rem}.row p{font-size:1.08rem}
 .row p{margin:0;color:var(--muted);max-width:none}
 .row p.why{margin-top:1.1rem;font-size:.9rem;line-height:1.6;color:var(--text);max-width:none}
 .why b{display:block;color:var(--k);font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:.76rem;margin-bottom:.15rem}
-.fig{width:100%;max-width:215px;height:auto;color:var(--accent)}
-.fig .l{fill:none;stroke:currentColor;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
-.np{fill:#f5b301;stroke:#b87a00;stroke-width:2}
 .prj{padding:1rem 0;border-top:1px solid var(--line)}.prj b{display:block}.prj span{display:block;color:var(--muted);font-size:.95rem}
 .ag{display:flex;gap:1.75rem 2.25rem;flex-wrap:wrap;justify-content:flex-start;align-items:center;margin-top:1.5rem}
 .ag .lg{min-width:150px;height:64px;font-size:.9rem}
@@ -188,15 +181,50 @@ h2.sh{font-size:1.7rem;margin-bottom:1.2rem}
 .info p{margin:.2rem 0 1rem;color:var(--muted)}.info b{color:var(--text);display:block}
 .ph{height:320px;border-radius:16px;display:grid;place-items:center;text-align:center;color:var(--muted);padding:1rem;background:linear-gradient(135deg,var(--accent-soft),var(--surface));border:1px solid var(--line)}
 footer{position:relative;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;padding:2rem 0}
-@media (max-width:760px){.row,.row.alt,.nw.has,.nw.nf,.nw.nf.has{grid-template-columns:1fr;gap:1.5rem}.row.alt .fg{order:0}.nm{display:flex;gap:.7rem;align-items:center;flex-wrap:wrap}.nt{margin:0;flex-direction:row;flex-wrap:wrap}}
+@media (max-width:760px){.row,.row.alt,.nw.has,.nw.nf,.nw.nf.has{grid-template-columns:1fr;gap:1.5rem}.row.alt .rimg{order:0}.row .rimg{min-height:0;height:280px}.nm{display:flex;gap:.7rem;align-items:center;flex-wrap:wrap}.nt{margin:0;flex-direction:row;flex-wrap:wrap}}
 footer::before{content:"";position:absolute;left:0;right:0;top:-1px;height:3px;background:linear-gradient(90deg,var(--c2),var(--c4),var(--c3),var(--c1))}
 nav a:hover{color:var(--accent)}
+.dv{display:flex;align-items:center;gap:.6rem;margin:3.6rem 0}
+.dv::before,.dv::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--line) 18%,var(--line) 82%,transparent)}
+.dv i{width:7px;height:7px;border-radius:50%;background:var(--k)}
+.rintro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:3.5rem;align-items:center}
+.rintro.noimg{grid-template-columns:1fr}
+.rintro h2{font-size:clamp(2rem,4.2vw,2.8rem);line-height:1.12;letter-spacing:-.01em;margin:.1rem 0 1.1rem}
+.rintro p:not(.sub){margin:0;color:var(--muted);font-size:1.08rem;text-align:justify;hyphens:none;white-space:pre-line}
+.rintro .sub{margin:0 0 .7rem}
+.rimg{position:relative;min-height:300px}
+.rimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.row{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:3.5rem;align-items:stretch}
+.row.alt{grid-template-columns:minmax(0,1fr) minmax(0,420px)}.row.alt .rimg{order:2}
+.row.noimg,.row.noimg.alt{grid-template-columns:1fr}
+.row .rtx{align-self:center}
+.methods{display:grid;grid-template-columns:repeat(5,1fr);gap:1.5rem}
+.mt{text-align:center}
+.mc{width:84px;height:84px;margin:0 auto .9rem;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--k) 13%,#fff);color:color-mix(in srgb,var(--k) 70%,var(--text));transition:transform .25s}
+.mt:hover .mc{transform:translateY(-3px) scale(1.05)}
+.mi{width:38px;height:38px}
+.mt p{margin:0;font-size:.98rem;font-weight:500;line-height:1.35;color:var(--text);text-align:center}
+@media (max-width:900px){.methods{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:760px){.rintro,.rintro.noimg{grid-template-columns:1fr;gap:2rem}.rintro .rimg{min-height:0;height:300px}}
+@media (max-width:520px){.methods{grid-template-columns:repeat(2,1fr)}}
+.hiring{display:flex;align-items:center;gap:1.2rem;max-width:580px;margin:1.6rem auto 0;padding:1.4rem 1.7rem;border:1.5px dashed var(--accent);border-radius:16px;background:color-mix(in srgb,var(--accent) 6%,var(--surface))}
+.hiring[hidden]{display:none}
+.hiring .hi{flex:none;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)}
+.hiring .hi svg{width:30px;height:30px}
+.hiring h3{font-size:1.3rem;margin:0 0 .25rem}
+.hiring p{margin:0;font-size:.95rem;color:var(--muted)}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
 <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M4 9h4v11H4zM6 3.5a2.2 2.2 0 110 4.4 2.2 2.2 0 010-4.4zM10 9h3.8v1.6c.6-1 1.9-1.9 3.8-1.9 3.5 0 4.4 2.2 4.4 5.2V20h-4v-5.3c0-1.3-.2-2.4-1.7-2.4s-2.1 1-2.1 2.5V20h-4z"/></symbol>
+<symbol id="i-person" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20.5c.8-4 3.6-6 7.5-6s6.7 2 7.5 6"/></symbol>
+<symbol id="m-flask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v5.2L4.6 18.2A2 2 0 0 0 6.4 21h11.2a2 2 0 0 0 1.8-2.8L14 8.2V3"/><path d="M7.4 15h9.2"/><circle cx="10.4" cy="17.7" r=".5"/><circle cx="13.6" cy="16.9" r=".5"/></symbol>
+<symbol id="m-instr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M3 20V4"/><path d="M5 17c2.2 0 2.4-9.5 4.4-9.5s2.2 9.5 4.6 9.5c1.6 0 1.8-5 3.2-5s1.6 5 3.8 5"/></symbol>
+<symbol id="m-nano" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.6"/><path d="M12 5.6V8.4M12 15.6v2.8M5.6 12H8.4M15.6 12h2.8M7.5 7.5l2 2M14.5 14.5l2 2M16.5 7.5l-2 2M9.5 14.5l-2 2"/><circle cx="12" cy="4.4" r="1.1"/><circle cx="12" cy="19.6" r="1.1"/><circle cx="4.4" cy="12" r="1.1"/><circle cx="19.6" cy="12" r="1.1"/><circle cx="6.6" cy="6.6" r="1.1"/><circle cx="17.4" cy="17.4" r="1.1"/><circle cx="17.4" cy="6.6" r="1.1"/><circle cx="6.6" cy="17.4" r="1.1"/></symbol>
+<symbol id="m-prep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h6M8.2 3v11.2a2.8 2.8 0 0 0 5.6 0V3"/><path d="M8.2 11.2h5.6"/><path d="M18 5.5c1.6 2 2.6 3.2 2.6 4.5a2.6 2.6 0 0 1-5.2 0c0-1.3 1-2.5 2.6-4.5z"/></symbol>
+<symbol id="m-data" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="12" width="4" height="8" rx="1"/><rect x="10" y="7" width="4" height="13" rx="1"/><rect x="17" y="10" width="4" height="10" rx="1"/><path d="M4 7l5.5-3.5L14 5.5 20 2"/></symbol>
 <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></symbol>
 <symbol id="i-bsky" viewBox="0 0 24 24"><path fill="currentColor" d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></symbol>
 <symbol id="i-scholar" viewBox="0 0 24 24"><path fill="currentColor" d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></symbol>
@@ -229,10 +257,9 @@ nav a:hover{color:var(--accent)}
 
 <section class="view" id="research"><div class="pagehead"><div class="wrap">
 <h1>Research</h1>
-<p class="sub" id="r-sub"></p>
-<p class="lead" id="r-intro"></p>
 </div></div><div class="wrap page">
-<div id="research-lines"></div>
+<div id="research-body"></div>
+<div class="dv"><i style="--k:var(--c2)"></i><i style="--k:var(--c4)"></i><i style="--k:var(--c3)"></i></div>
 <div id="transfer-wrap" hidden style="margin-bottom:5rem"><h2 class="sh" style="margin-top:3rem">Technological Transfer</h2><div id="transfer"></div></div>
 <h2 class="sh" style="margin-top:3rem">Funding</h2>
 <div id="projects"></div>
@@ -259,6 +286,7 @@ nav a:hover{color:var(--accent)}
 <h1>Team</h1>
 </div></div><div class="wrap page">
 <div class="grid team" id="team-list"></div>
+<div class="hiring" id="hiring" hidden><div class="hi"><svg><use href="#i-person"/></svg></div><div><h3>Hiring soon!</h3><p>If you are interested in joining our group, please see our <a href="#contact">contact information</a> and stay tuned to our <a href="#news">news section</a>.</p></div></div>
 <h2 class="sh" id="past-h" style="margin-top:6rem">Past members</h2>
 <div class="past" id="past-list"></div></div></section>
 
@@ -271,9 +299,9 @@ nav a:hover{color:var(--accent)}
 
 <section class="view" id="contact"><div class="pagehead"><div class="wrap">
 <h1>Contact</h1>
-<p class="lead">Our group brings together analytical chemistry, chromatography and mass spectrometry, nanomaterial synthesis, biochemistry and quantitative method development to study proteins, proteoforms and other biomolecules in complex samples. You can find more details in <a href="#research">Research</a>.</p>
-<p class="lead">We look for curious, collaborative people interested in quantitative proteomics and metabolomics, functional nanomaterials for biochemical and biomedical applications, or the characterization of environmental biomolecules. No specific prerequisites are required beyond enthusiasm for learning and a strong work ethic.</p>
 </div></div><div class="wrap page">
+<p class="lead" style="margin-bottom:1.1rem">Our group brings together analytical chemistry, chromatography and mass spectrometry, nanomaterial synthesis, biochemistry and quantitative method development to study proteins, proteoforms and other biomolecules in complex samples. You can find more details in <a href="#research">Research</a>.</p>
+<p class="lead" style="margin-bottom:3.5rem">We look for curious, collaborative people interested in quantitative proteomics and metabolomics, functional nanomaterials for biochemical and biomedical applications, or the characterization of environmental biomolecules. No specific prerequisites are required beyond enthusiasm for learning and a strong work ethic.</p>
 <h2 class="sh">Join our team</h2>
 <p class="lead hl" style="margin:0 0 .9rem;font-size:1rem">We are always happy to hear from prospective students, postdocs and collaborators. Contact us to discuss research topics and funding opportunities.</p>
 <p class="lead hl" style="margin:0 0 1.8rem;font-size:1rem">We also welcome Bachelor’s and Master’s thesis students (TFG/TFM), Erasmus+ trainees and students interested in an internship.</p>
@@ -317,7 +345,7 @@ const img=p=>String(p||'').replace(/^\/+/,'');
 const lnk=u=>{u=String(u||'').trim();return !u?'':/^https?:\/\//i.test(u)?u:'https://'+u};
 const get=f=>fetch('data/'+f+'.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({}));
 const mdx=s=>esc(s).replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
-const TC={'Lab news':'--c4','Lab life':'--c3','Publications':'--c2','Media coverage':'--c1','Open positions':'--c6','Awards':'--c5','Outreach':'--c7','Events and meetings':'--c8'};
+const TC={'Publication':'--c2','Funding':'--c7','Award':'--c3','Event':'--c8','Group':'--c4','Position':'--c6','People':'--c5','Press':'--c1'};
 const chip=x=>`<span class="tg" style="--k:var(${TC[x]||'--accent'})">${esc(x)}</span>`;
 const set=(id,h)=>{const e=document.getElementById(id);if(e)e.innerHTML=h};
 const fmt=d=>{const x=new Date(d);return isNaN(x)?'':x.toLocaleDateString('en-US',{month:'short',year:'numeric'})};
@@ -335,7 +363,7 @@ get('news').then(d=>{
  };
  set('homenews',a.slice(0,4).map(n=>card(n,false)).join(''));
  set('newslist',a.map(n=>card(n,true)).join(''));
- const ORD=['Lab news','Lab life','Publications','Media coverage','Open positions','Awards','Outreach','Events and meetings'],ko=t=>ORD.indexOf(t)<0?99:ORD.indexOf(t);
+ const ORD=['Publication','Funding','Award','Event','Group','Position','People','Press'],ko=t=>ORD.indexOf(t)<0?99:ORD.indexOf(t);
  const tags=[...new Set(a.flatMap(tg))].sort((x,y)=>ko(x)-ko(y)),fb=document.getElementById('filters');
  fb.innerHTML='';
  if(tags.length>1)['All',...tags].forEach((t,i)=>{
@@ -366,6 +394,7 @@ get('team').then(d=>{
   return `<div class="card"><div class="av">${p.photo?`<img src="${esc(img(p.photo))}" alt="${esc(p.name)}">`:esc(ini)}</div><div class="pinfo"><h3>${esc(p.name)}</h3><p class="role">${esc(p.role)}</p>${s.length?`<div class="soc">${s.join('')}</div>`:''}${p.bio?`<p class="bio">${esc(p.bio)}</p>`:''}</div></div>`;
  };
  set('team-list',cur.map(person).join(''));
+ const hb=document.getElementById('hiring');if(hb)hb.hidden=!d.hiring;
  set('past-list',past.map(p=>`<div>${esc(p.name)}<span>${[p.role,p.years,p.now?'Now: '+p.now:''].filter(Boolean).map(esc).join(' · ')}</span></div>`).join(''));
  const h=document.getElementById('past-h');if(h&&!past.length)h.style.display='none';
 });
@@ -384,10 +413,16 @@ get('publications').then(d=>{
 });
 
 get('research').then(d=>{
- if(d.subtitle)set('r-sub',esc(d.subtitle));
- if(d.intro)set('r-intro',esc(d.intro));
  const C={Coral:'var(--c1)',Violet:'var(--c2)',Teal:'var(--c4)',Amber:'var(--c3)',Pink:'var(--c5)',Blue:'var(--c6)'},A=['Coral','Violet','Teal','Amber','Pink','Blue'];
- set('research-lines',(d.lines||[]).map((l,i)=>`<div class="row${i%2?' alt':''}${l.image?'':' noimg'}" style="--k:${C[l.color]||C[A[i%A.length]]}">${l.image?`<div class="fg"><img class="fig" src="${esc(img(l.image))}" alt="${esc(l.title)}"></div>`:''}<div><h3>${esc(l.title)}</h3><p>${esc(l.description)}</p>${l.why?`<p class="why"><b>Why it matters</b>${esc(l.why)}</p>`:''}</div></div>`).join(''));
+ const IC={Flask:'m-flask',Instrument:'m-instr',Nanomaterial:'m-nano','Sample preparation':'m-prep','Data analysis':'m-data'},KC=['--c4','--c2','--c6','--c1','--c3'];
+ const dv='<div class="dv"><i style="--k:var(--c2)"></i><i style="--k:var(--c4)"></i><i style="--k:var(--c3)"></i></div>';
+ let h='';
+ if(d.headline||d.intro)h+=`<div class="rintro${d.image?'':' noimg'}"><div class="rtx">${d.subtitle?`<p class="sub">${esc(d.subtitle)}</p>`:''}${d.headline?`<h2>${esc(d.headline)}</h2>`:''}${d.intro?`<p>${mdx(d.intro)}</p>`:''}</div>${d.image?`<div class="rimg"><img src="${esc(img(d.image))}" alt=""></div>`:''}</div>`;
+ const ms=d.methods||[];
+ if(ms.length)h+=(h?dv:'')+`<h2 class="sh">${esc(d.methodsTitle||'What we do')}</h2><div class="methods">${ms.map((m,i)=>`<div class="mt" style="--k:var(${KC[i%5]})"><div class="mc"><svg class="mi"><use href="#${IC[m.icon]||'m-flask'}"/></svg></div><p>${esc(m.title)}</p></div>`).join('')}</div>`;
+ const ls=d.lines||[];
+ if(ls.length)h+=(h?dv:'')+ls.map((l,i)=>`<div class="row${i%2?' alt':''}${l.image?'':' noimg'}" style="--k:${C[l.color]||C[A[i%A.length]]}">${l.image?`<div class="rimg"><img src="${esc(img(l.image))}" alt="${esc(l.title)}"></div>`:''}<div class="rtx"><h3>${esc(l.title)}</h3><p>${mdx(l.description)}</p>${l.why?`<p class="why"><b>Why it matters</b>${mdx(l.why)}</p>`:''}</div></div>`).join(dv);
+ set('research-body',h);
 });
 
 get('technology').then(d=>{
