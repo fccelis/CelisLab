@@ -18,20 +18,9 @@ content:
           - name: tag
             label: Categories (you can choose more than one)
             type: select
-            description: |
-              Guía de categorías (solo para ti, no se ve en la web):
-              • Lab news: gente que se une o se va, nueva web, proyectos concedidos, tesis defendidas.
-              • Lab life: actividades no científicas del grupo (salidas de campo, celebraciones...).
-              • Publications: nuevas publicaciones y artículos.
-              • Media coverage: apariciones o entrevistas en medios, y comentarios en medios y revistas sobre la investigación del grupo.
-              • Open positions: nuevas posiciones.
-              • Awards: premios concedidos.
-              • Outreach: participación en actividades y publicaciones de divulgación.
-              • Events and meetings: congresos científicos (charlas, posters...).
-              Si una noticia encaja en dos (por ejemplo, una aparición en medios por un premio), marca las dos.
             options:
               multiple: true
-              values: [Lab news, Lab life, Publications, Media coverage, Open positions, Awards, Outreach, Events and meetings]
+              values: [Publication, Funding, Award, Event, Group, Position, People, Press]
           - { name: text, label: "Text (use **bold**, *italic* and [text](https://link) for links)", type: text }
           - { name: image, label: Photo (optional), type: image }
           - name: imageSize
@@ -46,6 +35,7 @@ content:
     path: data/team.json
     format: json
     fields:
+      - { name: hiring, label: "Show the Hiring soon! card", type: boolean }
       - name: items
         label: Members
         type: object
@@ -93,8 +83,22 @@ content:
     path: data/research.json
     format: json
     fields:
-      - { name: subtitle, label: Subheading, type: string }
-      - { name: intro, label: General description, type: text }
+      - { name: subtitle, label: Intro - small tagline (optional), type: string }
+      - { name: headline, label: Intro - title, type: string }
+      - { name: intro, label: Intro - text, type: text }
+      - { name: image, label: Intro - image, type: image }
+      - { name: methodsTitle, label: Methods - section title, type: string }
+      - name: methods
+        label: Methods (shown as a row of icons)
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - name: icon
+            label: Icon
+            type: select
+            options:
+              values: [Flask, Instrument, Nanomaterial, Sample preparation, Data analysis]
       - name: lines
         label: Research lines (order = order on the web)
         type: object
